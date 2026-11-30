@@ -1,0 +1,2117 @@
+{
+  "source": "https://wolt.com/ru/kaz/jezqazgan/restaurant/discovery-coffee-jezqazgan",
+  "retrieved": "2026-11-28",
+  "venue": {
+    "name": "Discovery Coffee Жезқазған",
+    "address": "Улица Омарова, 7/1",
+    "city": "Жезказган",
+    "phone": "+77087143179",
+    "image_url": "https://imageproxy.wolt.com/assets/693a916115afb071560330cb",
+    "opening_times_schedule": [
+      {
+        "day": "Понедельник",
+        "formatted_times": "08:00–24:00"
+      },
+      {
+        "day": "Вторник",
+        "formatted_times": "08:00–24:00"
+      },
+      {
+        "day": "Среда",
+        "formatted_times": "08:00–24:00"
+      },
+      {
+        "day": "Четверг",
+        "formatted_times": "08:00–24:00"
+      },
+      {
+        "day": "Пятница",
+        "formatted_times": "08:00–24:00"
+      },
+      {
+        "day": "Суббота",
+        "formatted_times": "08:00–24:00"
+      },
+      {
+        "day": "Воскресенье",
+        "formatted_times": "08:00–24:00"
+      }
+    ],
+    "delivery_times_schedule": [
+      {
+        "day": "Понедельник",
+        "formatted_times": "10:00–24:00"
+      },
+      {
+        "day": "Вторник",
+        "formatted_times": "10:00–24:00"
+      },
+      {
+        "day": "Среда",
+        "formatted_times": "10:00–24:00"
+      },
+      {
+        "day": "Четверг",
+        "formatted_times": "10:00–24:00"
+      },
+      {
+        "day": "Пятница",
+        "formatted_times": "10:00–24:00"
+      },
+      {
+        "day": "Суббота",
+        "formatted_times": "10:00–24:00"
+      },
+      {
+        "day": "Воскресенье",
+        "formatted_times": "10:00–24:00"
+      }
+    ],
+    "rating": {
+      "rating": 3,
+      "score": "8.6",
+      "score_raw": 8.6,
+      "volume": 100
+    },
+    "opening_note": "Пн–Сб 08:00–00:00, Вс 10:00–00:00 (Instagram и 2ГИС)",
+    "instagram_address": "Омарова 7А",
+    "two_gis_url": "https://2gis.kz/zhezkazgan/firm/70000001106160997",
+    "instagram_url": "https://www.instagram.com/discovery_coffee_zhezkazgan/",
+    "local_image": "assets/hero.webp",
+    "local_logo": "assets/logo.webp",
+    "wolt_phone": "+77476071760",
+    "whatsapp": "https://wa.me/77087143179",
+    "rating_2gis": {
+      "score": 4.8,
+      "ratings": 675,
+      "reviews": 403
+    },
+    "hours": {
+      "Mon": [
+        "08:00",
+        "00:00"
+      ],
+      "Tue": [
+        "08:00",
+        "00:00"
+      ],
+      "Wed": [
+        "08:00",
+        "00:00"
+      ],
+      "Thu": [
+        "08:00",
+        "00:00"
+      ],
+      "Fri": [
+        "08:00",
+        "00:00"
+      ],
+      "Sat": [
+        "08:00",
+        "00:00"
+      ],
+      "Sun": [
+        "10:00",
+        "00:00"
+      ]
+    }
+  },
+  "categories": [
+    {
+      "id": "2416d2b43907401eaba2fbb8",
+      "name": "ПИЦЦА 🍕",
+      "image": "https://wolt-menu-images-cdn.wolt.com/menu-images/5ea1c0c2005466b04dcc40a6/080338b8-4272-11ee-a9a2-3e3133b7d210_2c0ac2aa_1bd0_11ec_adb7_764386949495_dsc_5302.jpeg",
+      "item_ids": [
+        "bc2b0043f58e8a91b0c00e4c",
+        "b05987d0216056f416d83072",
+        "8a41f83f64db5e61bdad00ed",
+        "d7c18bd83d9a91928a3ee087",
+        "37a870c152b82b8a19240c1d",
+        "ad098361fa7713f1cc70c5ed",
+        "8410e8c729a27903afde5140",
+        "557cf7f2a7d53a6011f6aa07"
+      ]
+    },
+    {
+      "id": "89fd0884b4cf7ff09e3cd368",
+      "name": "ПАСТА 🍝",
+      "image": "https://wolt-menu-images-cdn.wolt.com/menu-images/5ea1c0c2005466b04dcc40a6/083ab428-4272-11ee-a9a2-3e3133b7d210_96b3b39c_cd54_11ec_9fe2_5a2ebb73cc26____________________________.jpeg",
+      "item_ids": [
+        "c7a0c61178d06dab77938752",
+        "b1920a792591d91148426b52",
+        "d464f85420ec9b441df3f209",
+        "03086ce18da9160498becf0c",
+        "79bc42c2007a0d1dd9fd2870",
+        "decee5ba6b8087bac7f99c00",
+        "a5f33d248ce7a49053e6f31b"
+      ]
+    },
+    {
+      "id": "4a0791008150244728381991",
+      "name": "ЗАВТРАКИ 🥞",
+      "image": "https://wolt-menu-images-cdn.wolt.com/menu-images/5ea1c0c2005466b04dcc40a6/0845eed8-4272-11ee-a9a2-3e3133b7d210_bf70af24_cd5e_11ec_a49f_5a2ebb73cc26_______________________________.jpeg",
+      "item_ids": [
+        "2391f8bb03e21d268eeb9557",
+        "13ff74b7553c55b121ccc35c",
+        "ac3d156221cf08d74931b511",
+        "cb616f54f52e9ae617ea6ce3",
+        "c15b561cf0ef2e3ad4361681",
+        "6d2ca01542bb21013b75665e",
+        "bb8ae0cfcde8119de859bc76",
+        "1b61fbd81cc47971bb625e62",
+        "6dd5193fdc7c397476394745",
+        "dcfdf942387cd5356c0b7da4",
+        "7c8dafdbc1d41c550eefed70",
+        "bffd06cba0837d2bff2d3df7",
+        "2fe352c0ab2098f0e387836d",
+        "81c9c7ce0bb948ad29ddc509",
+        "f4d27e29b92194bc28ca1cc8",
+        "34916fca61c3ac52e2cf4ce4",
+        "a4f93917ea0b6de56585b6a5",
+        "304e132b49519327cb3a75ce",
+        "fb14631baebf8608de3e271f",
+        "edf0c3515e918d44f5a3874b",
+        "e23799f1654df0e961f2b7cc",
+        "3a4a11bdabc6c1beaaea8a34",
+        "b55c8c90144b0ca97f7b5b98",
+        "f0172168b12186125419af8f",
+        "e66058f8b601d81b8d1cbc10"
+      ]
+    },
+    {
+      "id": "43aaebfd18d903a8239248ca",
+      "name": "САЛАТЫ 🥗",
+      "image": "https://wolt-menu-images-cdn.wolt.com/menu-images/5ea1c0c2005466b04dcc40a6/0866b6cc-4272-11ee-a9a2-3e3133b7d210_36848c28_9563_11eb_a3e3_d6a51a6c6bd6_______________________.jpeg",
+      "item_ids": [
+        "5e9abd9ba48d998b77394579",
+        "796f225a4dcff8e91900eafb",
+        "477bf69706b89fcd2aab26d7",
+        "4afb4db4ecd8b1a878f7616a",
+        "912e0e20a93c215bd0d79a66",
+        "c541d49c18b2c96375d09b96",
+        "786b9aafc6818d34348ec531"
+      ]
+    },
+    {
+      "id": "bf65eedae2da3bfd9e8e06df",
+      "name": "ГРИЛЬ  🍗",
+      "image": "https://wolt-menu-images-cdn.wolt.com/menu-images/5ea1c0c2005466b04dcc40a6/08edb974-4272-11ee-b66e-7ae07e7a93eb_420dbd9c_cd5e_11ec_85ad_5a7acd1321ba_________________.jpeg",
+      "item_ids": [
+        "188c954d2925a9b4f47c77be"
+      ]
+    },
+    {
+      "id": "af027b9ae9e059537c80ec64",
+      "name": "ФАСТ-ФУД",
+      "image": "https://wolt-menu-images-cdn.wolt.com/menu-images/5ea1c0c2005466b04dcc40a6/087f880a-4272-11ee-a9a2-3e3133b7d210_4cc1b7a6_9561_11eb_90ca_2669b4b7cd7f_____________.jpeg",
+      "item_ids": [
+        "42fa5e5e5b4b64a956febba6",
+        "3c05630efb2c060d6825cdbd",
+        "0a64f355d2a759b1fa8685df",
+        "66057b6ca1cc6cf6d91dd3dd",
+        "380816efdfcdc6b3d075b502",
+        "fa24ff2ab967fed2f1ff316b",
+        "3d480186e55e3675343721b0",
+        "625cedbe45f55dfa94f33850"
+      ]
+    },
+    {
+      "id": "a1c90ab6dc344eb59571c05a",
+      "name": "СУПЫ 🥘",
+      "image": "https://wolt-menu-images-cdn.wolt.com/menu-images/5ea1c0c2005466b04dcc40a6/8e4a0a76-e1ed-11ee-a072-ce8637f46989_dsc00314.jpg",
+      "item_ids": [
+        "41cef96c62cd8eb3788df371",
+        "499a21008cd1a41b4e759f3b",
+        "4af7690768529a98d78992d0",
+        "983445dde1e18c049020cfaf",
+        "208bb6480975e84669d711be",
+        "03a249aeefa048c9162ea4b8",
+        "cafff70a7e85fac74af61c9c",
+        "a9b5f64d0fa06d9ae6e27666"
+      ]
+    },
+    {
+      "id": "013b809e35249c303ed523be",
+      "name": "БУРГЕРЫ 🍔",
+      "image": "https://imageproxy.wolt.com/assets/67be9bcdf4c0e01be071a735",
+      "item_ids": [
+        "2fa2d4d3337a3d693d3a8c06",
+        "5b0c9dd93a8387f5e0d291f3",
+        "dfc8450a0b49aba04bf5e03f"
+      ]
+    },
+    {
+      "id": "efae1aaa6648b37b6d94964c",
+      "name": "ГОРЯЧИЕ БЛЮДА 🍗",
+      "image": "https://wolt-menu-images-cdn.wolt.com/menu-images/5ea1c0c2005466b04dcc40a6/089126fa-4272-11ee-a9a2-3e3133b7d210_68eecb78_cd5d_11ec_947c_a62b60876587_________________.jpeg",
+      "item_ids": [
+        "c4b2d431130f79075f0e1677",
+        "13423127baf02e132eb99bc0",
+        "b85801bae2a1a87edd8f9dfc",
+        "14df49b2f84c46b3a4c00a25",
+        "ed076321945f07694be43858",
+        "48cb4eddc2ba86fd0928981c",
+        "f1dcdfeb68f2f432de9eac2e",
+        "47fea8d678cbff8e6a7d1c13",
+        "df187289f0ed197e88c69b6e",
+        "2ce6d40884b8aaaf64c83d2b"
+      ]
+    },
+    {
+      "id": "87ceaa37e3511be4d069870b",
+      "name": "ВЫПЕЧКА 🥐 ",
+      "image": "https://wolt-menu-images-cdn.wolt.com/menu-images/5ea1c0c2005466b04dcc40a6/08f0d5e6-4272-11ee-b66e-7ae07e7a93eb_01576b76_b10c_11ed_a816_1e6f2c13295b_dsc04911.jpeg",
+      "item_ids": [
+        "e389878a279dbf1a3d1b2903",
+        "cc00ad6a78134b42eb0f9811",
+        "2a5e22d4dfc590a7deb29957",
+        "a64592b8b088f80ea5ae3ed8",
+        "8671ebf67ef4a6b52497cdea",
+        "279e2dd21a239118c0917810"
+      ]
+    },
+    {
+      "id": "bb2e779601320354230551c4",
+      "name": "ПИРОГИ 🥧",
+      "image": "https://imageproxy.wolt.com/assets/67c0081810329e72116c5aeb",
+      "item_ids": [
+        "5e10d59c439167966c7bfea8"
+      ]
+    },
+    {
+      "id": "cec991a375b08297f98d7134",
+      "name": "ТОРТЫ 🍰",
+      "image": "https://wolt-menu-images-cdn.wolt.com/menu-images/5ea1c0c2005466b04dcc40a6/08fc597a-4272-11ee-b66e-7ae07e7a93eb_fcac2534_a1ee_11ed_a81c_d6254883126a_dsc03564.jpeg",
+      "item_ids": [
+        "4c938286c746f8c27f94add6",
+        "4bfa8bbb906e75bc4f254676",
+        "3975d74d86297f5486b1d42a",
+        "7cbf32663c7aba572319c8ec"
+      ]
+    },
+    {
+      "id": "fe176de857c09b5e23226768",
+      "name": "ЧИЗКЕЙКИ 🍰",
+      "image": "https://imageproxy.wolt.com/assets/67b1c70589f6b4551b2a06c7",
+      "item_ids": [
+        "1e357be8c87bb7be70f71ee5",
+        "62007c5fa58654476e608220",
+        "86feef1c373811e5b9924e32",
+        "4d14be607ca6e9cd64b78918"
+      ]
+    },
+    {
+      "id": "733997ae4b2bd7dcd84c53f0",
+      "name": "ДЕСЕРТЫ 🍰",
+      "image": "https://wolt-menu-images-cdn.wolt.com/menu-images/5ea1c0c2005466b04dcc40a6/3aa655e0-e216-11ee-8a58-c6df4ba9e4ad_dsc03246.jpg",
+      "item_ids": [
+        "e8856a885ae775e3f02b13c5",
+        "8e4881aa191ec431bab4e8c4",
+        "49d2933332171df251a24948",
+        "54c0d7a95c24a39f6e565691",
+        "703b5daa0e5faf7a788c0959",
+        "81c1ac9d3489d7659f791c33",
+        "1b24d27b475e7d407063682e"
+      ]
+    },
+    {
+      "id": "79de83e1b33412eac858285e",
+      "name": "ГАРНИРЫ 🍚",
+      "image": "https://wolt-menu-images-cdn.wolt.com/menu-images/5ea1c0c2005466b04dcc40a6/0897eff8-4272-11ee-a9a2-3e3133b7d210_2e340f64_95e3_11eb_8b53_4e3cc2e2a30a____________.jpeg",
+      "item_ids": [
+        "63d2245c2be2721cfebcf9af",
+        "b4bbe97da3839f5894d7ea52",
+        "0ee7ba77c19c5270a926a5c3",
+        "5221d4c0c4829a9c48bef9dd",
+        "cbe3610995ca5c574a87490e",
+        "7c9734da78291d46c556457b"
+      ]
+    },
+    {
+      "id": "5aeb4c0b0cec07235efca3ef",
+      "name": "ЗАКУСКИ",
+      "image": "https://wolt-menu-images-cdn.wolt.com/menu-images/5ea1c0c2005466b04dcc40a6/08a07b0a-4272-11ee-a9a2-3e3133b7d210_75b9a8e4_d9bb_11ed_8944_4e511504cb44_dsc00891.jpeg",
+      "item_ids": [
+        "f7fdaefa1f3aa55b07520e6d"
+      ]
+    },
+    {
+      "id": "e9a528a6c1cb8183eaf70338",
+      "name": "КОФЕ ☕️",
+      "image": "https://wolt-menu-images-cdn.wolt.com/menu-images/5ea1c0c2005466b04dcc40a6/08a96724-4272-11ee-a9a2-3e3133b7d210_e9f27bd2_95de_11eb_b4ae_169538425c83_________.jpeg",
+      "item_ids": [
+        "06678bd4f1448c5239ddbb22",
+        "1c64937af5675fe11e5e2971",
+        "eb02b594368984ccda3314b0",
+        "f1088d8fe1f4bcf89b7cfe02",
+        "75d14047ed167bbcc42c56ac",
+        "35d4edb1951e91de78614df7",
+        "5299943111a62c2c7cc79040",
+        "b632e25f450b54547462b6ca",
+        "3732119a9289148bb4b5d614"
+      ]
+    },
+    {
+      "id": "31e5b2bbd06cac7f6f2448ad",
+      "name": "ДОБАВКИ К КОФЕ 🫕",
+      "image": "https://wolt-menu-images-cdn.wolt.com/menu-images/5fcf19c764ad4f5504c067db/7d62b4d0-9bab-11ed-b562-7665455d3cd5_150x150",
+      "item_ids": [
+        "9a11004e86e9b92021a4a5ac",
+        "9ba448f888c84e3898e13cce",
+        "e28bf4aba8bc550498d0da70",
+        "5f23909f64dbc4032034f10d",
+        "f2b988100f8d40ea4b64c401",
+        "bfcab227203b38057f1bed85",
+        "e060d12291798875a159493b",
+        "0b50fe7b32f5c8b91e3fe35b",
+        "02effe0e6bbda067f5574586",
+        "fc397a1028ef8b2d076b7b85",
+        "ae7f68b8037cef05b967d9eb",
+        "f1e5b9964f60b194199156e4",
+        "42c172bf5ede47e53284d3bb",
+        "c0efe01433ea7f551ce8ba70",
+        "726d3ae8e41a3d15e6d4818e",
+        "ddd458291454f9783cc42290"
+      ]
+    },
+    {
+      "id": "0e7bd9dfc63248788302f527",
+      "name": "КОКТЕЙЛИ С КОФЕ ☕️",
+      "image": "https://wolt-menu-images-cdn.wolt.com/menu-images/5ea1c0c2005466b04dcc40a6/08ac8468-4272-11ee-a9a2-3e3133b7d210_d0851bc8_893c_11ea_8893_0a58646c2405_dsc_4599__1_.jpeg",
+      "item_ids": [
+        "3c0f8cb1a589e7f75d82aabe",
+        "ef90f2ab5e5e83d7ae21d104",
+        "c2659a54d5fb0a628e7d8daa",
+        "c5fdc4b531ef62432f8829f9"
+      ]
+    },
+    {
+      "id": "fc0bf8e2ae8e4acdbc4da1bf",
+      "name": "АВТОРСКИЕ ЧАИ ☕️",
+      "image": "https://wolt-menu-images-cdn.wolt.com/menu-images/5ea1c0c2005466b04dcc40a6/08b89334-4272-11ee-b66e-7ae07e7a93eb_d90f2bc6_8883_11ea_944c_0a58646bd708_dsc_4241.jpeg",
+      "item_ids": [
+        "885276fcf915e8a78ece903a",
+        "970fcfc6886b35a81325d7cd",
+        "07726d373b50d7775ff83b5f",
+        "be8e2881d287873cab12133b",
+        "88a04ab4fdc8ed471bbb6196",
+        "2b16416e9bc19d5819b60923"
+      ]
+    },
+    {
+      "id": "0275c793e1b73e1c2a7c4f74",
+      "name": "КАКАО ☕️",
+      "image": "https://wolt-menu-images-cdn.wolt.com/menu-images/5ea1c0c2005466b04dcc40a6/08c47ed8-4272-11ee-b66e-7ae07e7a93eb_8c4bb30a_955b_11eb_a5b5_ca67be6dc4d5______________________________.jpeg",
+      "item_ids": [
+        "5de5ffe97a23bc1bb7fe9172"
+      ]
+    },
+    {
+      "id": "56df9ddff93fd1259d83e97b",
+      "name": "ЛИМОНАДЫ 🍸",
+      "image": "https://wolt-menu-images-cdn.wolt.com/menu-images/5ea1c0c2005466b04dcc40a6/08cc1c06-4272-11ee-b66e-7ae07e7a93eb_a309cbb6_95df_11eb_bac3_760a588a4700_____________.jpeg",
+      "item_ids": [
+        "ad373330b5d02866dd323269",
+        "d3e50ee4c7f897ed712d7fc3",
+        "321a12b7c116e6d97633ffc5",
+        "dc2d131ea8a4ba5e72abca29",
+        "1e8d8a22839c616efaab5df5",
+        "2d42d8d378c93ecad03c7c67"
+      ]
+    },
+    {
+      "id": "86ba5cae770df93097e4c093",
+      "name": "АВТОРСКИЕ КОКТЕЙЛИ 🍹",
+      "image": "https://wolt-menu-images-cdn.wolt.com/menu-images/5ea1c0c2005466b04dcc40a6/08d2538c-4272-11ee-b66e-7ae07e7a93eb_7165763a_955a_11eb_a8fd_72be99f9402c_____________________________________________________.jpeg",
+      "item_ids": [
+        "291be9df45556018d1284616",
+        "e02cff5295bddc90e0e858ca",
+        "fb448761c4030a52bb33463b",
+        "7964dc30fc411def0c38383c",
+        "af32e2992e93fb14a63012ee"
+      ]
+    },
+    {
+      "id": "561af1c14d8742d41d8094ba",
+      "name": "МОЛОЧНЫЕ КОКТЕЙЛИ 🥛",
+      "image": "https://imageproxy.wolt.com/assets/67bf51a07d14106f0111a937",
+      "item_ids": [
+        "9a3a79019547ddbcddcb0c50",
+        "42cabcf4ba489e239dcb583c",
+        "945b150b6160def258c898e5"
+      ]
+    },
+    {
+      "id": "407fe68b2cf6697f39472ce9",
+      "name": "СМУЗИ 🥤",
+      "image": "https://wolt-menu-images-cdn.wolt.com/menu-images/5ea1c0c2005466b04dcc40a6/08df72e2-4272-11ee-b66e-7ae07e7a93eb_a52246ae_8590_11ea_a667_0a58646a7009_______________.jpeg",
+      "item_ids": [
+        "ce56658183996561554078ed",
+        "1adf8265fccc93a42b54a5b1",
+        "4c9f1abfaf073a9b65f90a51"
+      ]
+    },
+    {
+      "id": "5f351ad457b52245eb42b420",
+      "name": "СВЕЖЕВЫЖАТЫЕ СОКИ 🥤",
+      "image": "https://wolt-menu-images-cdn.wolt.com/menu-images/5ea1c0c2005466b04dcc40a6/08e331e8-4272-11ee-b66e-7ae07e7a93eb_atnljfhiavjwi6dlnv0n",
+      "item_ids": [
+        "f6ddac0b4f1dc2434d8dbacc"
+      ]
+    },
+    {
+      "id": "1138cba55b7040802a14a08e",
+      "name": "НАПИТКИ 🥤",
+      "image": "https://wolt-menu-images-cdn.wolt.com/menu-images/5ea1c0c2005466b04dcc40a6/08e77bd6-4272-11ee-b66e-7ae07e7a93eb_xvmovkqhdhaz6bsrz4fn",
+      "item_ids": [
+        "d849611aaf57470097e1293c",
+        "b1e16e30e9ba34873676d245",
+        "f67dcb7b7cfe392467062df8"
+      ]
+    }
+  ],
+  "items": [
+    {
+      "id": "02effe0e6bbda067f5574586",
+      "name": "Карамель",
+      "description": "Карамель",
+      "price": 100.0,
+      "image": "https://wolt-menu-images-cdn.wolt.com/menu-images/5fcf19c764ad4f5504c067db/7d62b4d0-9bab-11ed-b562-7665455d3cd5_150x150",
+      "available": true,
+      "popular": false,
+      "local_image": "assets/02effe0e6bbda067f5574586.webp"
+    },
+    {
+      "id": "03086ce18da9160498becf0c",
+      "name": "Фетучини с филе цыпленка и грибами",
+      "description": "Ломтики обжаренного филе цыпленка\nв сливочном соусе с шампиньонами.",
+      "price": 3400.0,
+      "image": "https://wolt-menu-images-cdn.wolt.com/menu-images/5ea1c0c2005466b04dcc40a6/08416110-4272-11ee-a9a2-3e3133b7d210_e1381b16_9564_11eb_9908_ca0d60587753_____________________________.jpeg",
+      "available": true,
+      "popular": true,
+      "local_image": "assets/03086ce18da9160498becf0c.webp"
+    },
+    {
+      "id": "03a249aeefa048c9162ea4b8",
+      "name": "Рамен с курицей",
+      "description": "Рамен с курицей",
+      "price": 2700.0,
+      "image": "https://imageproxy.wolt.com/assets/67be9a74f4c0e01be071a726",
+      "available": true,
+      "popular": false,
+      "local_image": "assets/03a249aeefa048c9162ea4b8.webp"
+    },
+    {
+      "id": "06678bd4f1448c5239ddbb22",
+      "name": "Кофе \"Эспрессо\" (30 мл.)",
+      "description": "Крепкий, яркий, насыщенный, основа всех кофейных напитков.",
+      "price": 860.0,
+      "image": "https://wolt-menu-images-cdn.wolt.com/menu-images/5ea1c0c2005466b04dcc40a6/08a96724-4272-11ee-a9a2-3e3133b7d210_e9f27bd2_95de_11eb_b4ae_169538425c83_________.jpeg",
+      "available": true,
+      "popular": false,
+      "local_image": "assets/06678bd4f1448c5239ddbb22.webp"
+    },
+    {
+      "id": "07726d373b50d7775ff83b5f",
+      "name": "Ягодный с чабрецом",
+      "description": "Ягодный с чабрецом",
+      "price": 1950.0,
+      "image": "https://wolt-menu-images-cdn.wolt.com/menu-images/5ea1c0c2005466b04dcc40a6/08bca9d8-4272-11ee-b66e-7ae07e7a93eb_28b218fa_95df_11eb_8938_0658c0f95999_______________________.jpeg",
+      "available": true,
+      "popular": false,
+      "local_image": "assets/07726d373b50d7775ff83b5f.webp"
+    },
+    {
+      "id": "0a64f355d2a759b1fa8685df",
+      "name": "Ролл с курицей и капустой",
+      "description": "Ролл с курицей и капустой",
+      "price": 3300.0,
+      "image": "https://imageproxy.wolt.com/assets/690ab2bbd3889ce7b30eb7d4",
+      "available": true,
+      "popular": false,
+      "local_image": "assets/0a64f355d2a759b1fa8685df.webp"
+    },
+    {
+      "id": "0b50fe7b32f5c8b91e3fe35b",
+      "name": "Лесной орех",
+      "description": "Лесной орех",
+      "price": 100.0,
+      "image": "https://wolt-menu-images-cdn.wolt.com/menu-images/5fcf19c764ad4f5504c067db/7d62b4d0-9bab-11ed-b562-7665455d3cd5_150x150",
+      "available": true,
+      "popular": false,
+      "local_image": "assets/0b50fe7b32f5c8b91e3fe35b.webp"
+    },
+    {
+      "id": "0ee7ba77c19c5270a926a5c3",
+      "name": "Картофель фри",
+      "description": "Картофель фри",
+      "price": 1400.0,
+      "image": "https://wolt-menu-images-cdn.wolt.com/menu-images/5ea1c0c2005466b04dcc40a6/0899f7ee-4272-11ee-a9a2-3e3133b7d210_dbf878ba_d9c0_11ed_a942_6abddc889acc_dsc01395.jpeg",
+      "available": true,
+      "popular": false,
+      "local_image": "assets/0ee7ba77c19c5270a926a5c3.webp"
+    },
+    {
+      "id": "13423127baf02e132eb99bc0",
+      "name": "Говяжьи котлеты с пюре",
+      "description": "Говяжьи котлеты с пюре",
+      "price": 4400.0,
+      "image": "https://wolt-menu-images-cdn.wolt.com/menu-images/5ea1c0c2005466b04dcc40a6/6159c5f6-5a6a-11ef-905a-4285ecc55cc0_dsc00008.jpg",
+      "available": true,
+      "popular": false,
+      "local_image": "assets/13423127baf02e132eb99bc0.webp"
+    },
+    {
+      "id": "13ff74b7553c55b121ccc35c",
+      "name": "Блины со сметаной",
+      "description": "Блины со сметаной",
+      "price": 1300.0,
+      "image": "https://wolt-menu-images-cdn.wolt.com/menu-images/5ea1c0c2005466b04dcc40a6/084a5d42-4272-11ee-a9a2-3e3133b7d210_f18f2b52_cd5e_11ec_9be4_ca6867ebd687_________________.jpeg",
+      "available": true,
+      "popular": false,
+      "local_image": "assets/13ff74b7553c55b121ccc35c.webp"
+    },
+    {
+      "id": "14df49b2f84c46b3a4c00a25",
+      "name": "Котлета из индейки с жареными грибами",
+      "description": "Котлета из индейки с жареными грибами",
+      "price": 4000.0,
+      "image": "https://wolt-menu-images-cdn.wolt.com/menu-images/5ea1c0c2005466b04dcc40a6/0895b5e4-4272-11ee-a9a2-3e3133b7d210_2e42b41c_cd5d_11ec_ad29_f6e2ba7994f1______________________________________.jpeg",
+      "available": true,
+      "popular": false,
+      "local_image": "assets/14df49b2f84c46b3a4c00a25.webp"
+    },
+    {
+      "id": "188c954d2925a9b4f47c77be",
+      "name": "Запечённая сёмга с брокколи",
+      "description": "Запечённая сёмга с брокколи",
+      "price": 5600.0,
+      "image": "https://imageproxy.wolt.com/assets/67d297066bbe917b785ea22c",
+      "available": true,
+      "popular": false,
+      "local_image": "assets/188c954d2925a9b4f47c77be.webp"
+    },
+    {
+      "id": "1adf8265fccc93a42b54a5b1",
+      "name": "Смузи киви-ананас",
+      "description": "Смузи киви-ананас",
+      "price": 1950.0,
+      "image": "https://wolt-menu-images-cdn.wolt.com/menu-images/5ea1c0c2005466b04dcc40a6/08e0ad6a-4272-11ee-b66e-7ae07e7a93eb_9eededf6_8590_11ea_b8fe_0a58646a610f_______________.jpeg",
+      "available": true,
+      "popular": false,
+      "local_image": "assets/1adf8265fccc93a42b54a5b1.webp"
+    },
+    {
+      "id": "1b24d27b475e7d407063682e",
+      "name": "корпусное пирожное фисташка",
+      "description": "",
+      "price": 2050.0,
+      "image": "https://imageproxy.wolt.com/assets/67be9eed7d14106f01117439",
+      "available": true,
+      "popular": false,
+      "local_image": "assets/1b24d27b475e7d407063682e.webp"
+    },
+    {
+      "id": "1b61fbd81cc47971bb625e62",
+      "name": "Завтрак Discovery",
+      "description": "Завтрак Discovery",
+      "price": 3850.0,
+      "image": "https://imageproxy.wolt.com/assets/67d290858df525635d5e6b1a",
+      "available": true,
+      "popular": false,
+      "local_image": "assets/1b61fbd81cc47971bb625e62.webp"
+    },
+    {
+      "id": "1c64937af5675fe11e5e2971",
+      "name": "Американо",
+      "description": "Двойная порция классического эспрессо, смягченная добавлением горячей воды.",
+      "price": 1050.0,
+      "image": "https://wolt-menu-images-cdn.wolt.com/menu-images/5ea1c0c2005466b04dcc40a6/08a4eadc-4272-11ee-a9a2-3e3133b7d210_dd7c04b8_95de_11eb_b32e_0658c0f95999__________________.jpeg",
+      "available": true,
+      "popular": false,
+      "local_image": "assets/1c64937af5675fe11e5e2971.webp"
+    },
+    {
+      "id": "1e357be8c87bb7be70f71ee5",
+      "name": "Чизкейк Фисташка-Малина",
+      "description": "Чизкейк Фисташка-Малина",
+      "price": 2700.0,
+      "image": "https://imageproxy.wolt.com/assets/67b1c40ab6b7de2eca591a8d",
+      "available": true,
+      "popular": false,
+      "local_image": "assets/1e357be8c87bb7be70f71ee5.webp"
+    },
+    {
+      "id": "1e8d8a22839c616efaab5df5",
+      "name": "Лимонад \"Мандарин-маракуйя\" (480 мл.)",
+      "description": "Гармоничное сочетание мандарина, маракуйи и мяты",
+      "price": 1800.0,
+      "image": "https://wolt-menu-images-cdn.wolt.com/menu-images/5ea1c0c2005466b04dcc40a6/08cfa22c-4272-11ee-b66e-7ae07e7a93eb_211763cc_cd68_11ec_9729_d6e7858814fd__________________________.jpeg",
+      "available": true,
+      "popular": false,
+      "local_image": "assets/1e8d8a22839c616efaab5df5.webp"
+    },
+    {
+      "id": "208bb6480975e84669d711be",
+      "name": "Куриный суп с лапшой",
+      "description": "Куриный суп с лапшой",
+      "price": 1700.0,
+      "image": "https://wolt-menu-images-cdn.wolt.com/menu-images/5ea1c0c2005466b04dcc40a6/087a7554-4272-11ee-a9a2-3e3133b7d210_75989e7a_95dd_11eb_836c_d2521aa88900____________.jpeg",
+      "available": true,
+      "popular": true,
+      "local_image": "assets/208bb6480975e84669d711be.webp"
+    },
+    {
+      "id": "2391f8bb03e21d268eeb9557",
+      "name": "Каша овсяная с вяленой вишней",
+      "description": "Каша овсяная с вяленой вишней",
+      "price": 1500.0,
+      "image": "https://wolt-menu-images-cdn.wolt.com/menu-images/5ea1c0c2005466b04dcc40a6/0845eed8-4272-11ee-a9a2-3e3133b7d210_bf70af24_cd5e_11ec_a49f_5a2ebb73cc26_______________________________.jpeg",
+      "available": true,
+      "popular": false,
+      "local_image": "assets/2391f8bb03e21d268eeb9557.webp"
+    },
+    {
+      "id": "279e2dd21a239118c0917810",
+      "name": "круассан фундучный",
+      "description": "",
+      "price": 1690.0,
+      "image": "https://imageproxy.wolt.com/assets/67be9aca7d14106f01117413",
+      "available": true,
+      "popular": false,
+      "local_image": "assets/279e2dd21a239118c0917810.webp"
+    },
+    {
+      "id": "291be9df45556018d1284616",
+      "name": "Ванильный раф",
+      "description": "Ванильный раф",
+      "price": 1800.0,
+      "image": "https://wolt-menu-images-cdn.wolt.com/menu-images/5ea1c0c2005466b04dcc40a6/08d2538c-4272-11ee-b66e-7ae07e7a93eb_7165763a_955a_11eb_a8fd_72be99f9402c_____________________________________________________.jpeg",
+      "available": true,
+      "popular": false,
+      "local_image": "assets/291be9df45556018d1284616.webp"
+    },
+    {
+      "id": "2a5e22d4dfc590a7deb29957",
+      "name": "Круассан с курицей",
+      "description": "Круассан с курицей",
+      "price": 2100.0,
+      "image": "https://wolt-menu-images-cdn.wolt.com/menu-images/5ea1c0c2005466b04dcc40a6/08f37b7a-4272-11ee-b66e-7ae07e7a93eb_ea8c4a58_1bc8_11ec_96fd_8209a7f02258_dsc_5411.jpeg",
+      "available": true,
+      "popular": false,
+      "local_image": "assets/2a5e22d4dfc590a7deb29957.webp"
+    },
+    {
+      "id": "2b16416e9bc19d5819b60923",
+      "name": "Ташкентский",
+      "description": "Ташкентский",
+      "price": 1950.0,
+      "image": "https://imageproxy.wolt.com/assets/67bf51443b60946f71ca3014",
+      "available": true,
+      "popular": false,
+      "local_image": "assets/2b16416e9bc19d5819b60923.webp"
+    },
+    {
+      "id": "2ce6d40884b8aaaf64c83d2b",
+      "name": "Кордон блю",
+      "description": "",
+      "price": 3800.0,
+      "image": "https://imageproxy.wolt.com/assets/6a4f3342036cbdf8f0b73bc8",
+      "available": true,
+      "popular": false,
+      "local_image": "assets/2ce6d40884b8aaaf64c83d2b.webp"
+    },
+    {
+      "id": "2d42d8d378c93ecad03c7c67",
+      "name": "Лимонад \"Цитрусовый киви\" (1000 мл.)",
+      "description": "Освежающее сочетание киви и цитруса",
+      "price": 2700.0,
+      "image": "https://wolt-menu-images-cdn.wolt.com/menu-images/5ea1c0c2005466b04dcc40a6/08d11d78-4272-11ee-b66e-7ae07e7a93eb_0e0af3d6_8876_11ea_8698_0a58646bce0b_dsc_4470.jpeg",
+      "available": true,
+      "popular": false,
+      "local_image": "assets/2d42d8d378c93ecad03c7c67.webp"
+    },
+    {
+      "id": "2fa2d4d3337a3d693d3a8c06",
+      "name": "Бургер с сочной говяжьей котлетой",
+      "description": "Говяжья котлета, булочка для гамбургера, листья салата, помидоры, огурцы маринованные.Подается с картошкой фри",
+      "price": 3400.0,
+      "image": "https://imageproxy.wolt.com/assets/67be9bcdf4c0e01be071a735",
+      "available": true,
+      "popular": true,
+      "local_image": "assets/2fa2d4d3337a3d693d3a8c06.webp"
+    },
+    {
+      "id": "2fe352c0ab2098f0e387836d",
+      "name": "Каша рисовая",
+      "description": "Готовятся на молоке. Наполнители-топпинги.",
+      "price": 1500.0,
+      "image": "https://wolt-menu-images-cdn.wolt.com/menu-images/5ea1c0c2005466b04dcc40a6/08630158-4272-11ee-a9a2-3e3133b7d210_49cf012e_955d_11eb_9c64_d23a7735e1d3_____________.jpeg",
+      "available": true,
+      "popular": false,
+      "local_image": "assets/2fe352c0ab2098f0e387836d.webp"
+    },
+    {
+      "id": "304e132b49519327cb3a75ce",
+      "name": "Боул баварский",
+      "description": "",
+      "price": 2700.0,
+      "image": "https://imageproxy.wolt.com/assets/67d2929b6bbe917b785ea168",
+      "available": true,
+      "popular": false,
+      "local_image": "assets/304e132b49519327cb3a75ce.webp"
+    },
+    {
+      "id": "321a12b7c116e6d97633ffc5",
+      "name": "Лимонад \"Цитрусовый киви\" (480 мл.)",
+      "description": "Освежающее сочетание киви и цитруса",
+      "price": 1800.0,
+      "image": "https://wolt-menu-images-cdn.wolt.com/menu-images/5ea1c0c2005466b04dcc40a6/08d11d78-4272-11ee-b66e-7ae07e7a93eb_0e0af3d6_8876_11ea_8698_0a58646bce0b_dsc_4470.jpeg",
+      "available": true,
+      "popular": false,
+      "local_image": "assets/321a12b7c116e6d97633ffc5.webp"
+    },
+    {
+      "id": "34916fca61c3ac52e2cf4ce4",
+      "name": "Боул с курицей",
+      "description": "",
+      "price": 2800.0,
+      "image": "https://wolt-menu-images-cdn.wolt.com/menu-images/5ea1c0c2005466b04dcc40a6/15e1c7b8-e210-11ee-bfa9-66cdbe0d9bc4_dsc00070.jpg",
+      "available": true,
+      "popular": false,
+      "local_image": "assets/34916fca61c3ac52e2cf4ce4.webp"
+    },
+    {
+      "id": "35d4edb1951e91de78614df7",
+      "name": "Кофе \"Эспрессо\" (60 мл.)",
+      "description": "Крепкий, яркий, насыщенный, основа всех кофейных напитков",
+      "price": 970.0,
+      "image": "https://wolt-menu-images-cdn.wolt.com/menu-images/5ea1c0c2005466b04dcc40a6/08a96724-4272-11ee-a9a2-3e3133b7d210_e9f27bd2_95de_11eb_b4ae_169538425c83_________.jpeg",
+      "available": true,
+      "popular": false,
+      "local_image": "assets/35d4edb1951e91de78614df7.webp"
+    },
+    {
+      "id": "3732119a9289148bb4b5d614",
+      "name": "Айс латте",
+      "description": "",
+      "price": 1390.0,
+      "image": null,
+      "available": true,
+      "popular": false
+    },
+    {
+      "id": "37a870c152b82b8a19240c1d",
+      "name": "Пицца Маргарита",
+      "description": "Соус томатный, томаты, сыр Моцареллa.",
+      "price": 3300.0,
+      "image": "https://wolt-menu-images-cdn.wolt.com/menu-images/5ea1c0c2005466b04dcc40a6/0837d46a-4272-11ee-a9a2-3e3133b7d210_c03cba8c_955c_11eb_9894_82b9a2f0b170________________.jpeg",
+      "available": true,
+      "popular": false,
+      "local_image": "assets/37a870c152b82b8a19240c1d.webp"
+    },
+    {
+      "id": "380816efdfcdc6b3d075b502",
+      "name": "Ролл с говядиной",
+      "description": "Ролл с говядиной",
+      "price": 3600.0,
+      "image": "https://imageproxy.wolt.com/assets/690ab2b3d3889ce7b30eb7d3",
+      "available": true,
+      "popular": false,
+      "local_image": "assets/380816efdfcdc6b3d075b502.webp"
+    },
+    {
+      "id": "3975d74d86297f5486b1d42a",
+      "name": "Наполеон",
+      "description": "Наполеон",
+      "price": 2300.0,
+      "image": "https://imageproxy.wolt.com/assets/67bf51f7f4c0e01be071d4b3",
+      "available": true,
+      "popular": false,
+      "local_image": "assets/3975d74d86297f5486b1d42a.webp"
+    },
+    {
+      "id": "3a4a11bdabc6c1beaaea8a34",
+      "name": "Парижский завтрак",
+      "description": "",
+      "price": 2700.0,
+      "image": "https://imageproxy.wolt.com/assets/6a4f332769da161c0fd800fd",
+      "available": true,
+      "popular": false,
+      "local_image": "assets/3a4a11bdabc6c1beaaea8a34.webp"
+    },
+    {
+      "id": "3c05630efb2c060d6825cdbd",
+      "name": "Крылышки хрустящие с фри",
+      "description": "Крылышки хрустящие с фри",
+      "price": 3600.0,
+      "image": "https://imageproxy.wolt.com/assets/68d44019e1d96d900932eb72",
+      "available": true,
+      "popular": true,
+      "local_image": "assets/3c05630efb2c060d6825cdbd.webp"
+    },
+    {
+      "id": "3c0f8cb1a589e7f75d82aabe",
+      "name": "Арахисовый фраппе",
+      "description": "Эспрессо, мороженое, арахисовая паста, сироп, молоко, мёд.",
+      "price": 2000.0,
+      "image": "https://wolt-menu-images-cdn.wolt.com/menu-images/5ea1c0c2005466b04dcc40a6/08ac8468-4272-11ee-a9a2-3e3133b7d210_d0851bc8_893c_11ea_8893_0a58646c2405_dsc_4599__1_.jpeg",
+      "available": true,
+      "popular": false,
+      "local_image": "assets/3c0f8cb1a589e7f75d82aabe.webp"
+    },
+    {
+      "id": "3d480186e55e3675343721b0",
+      "name": "сырные палочки",
+      "description": "",
+      "price": 2400.0,
+      "image": "https://imageproxy.wolt.com/assets/67b2f1f189f6b4551b2a112b",
+      "available": true,
+      "popular": false,
+      "local_image": "assets/3d480186e55e3675343721b0.webp"
+    },
+    {
+      "id": "41cef96c62cd8eb3788df371",
+      "name": "Рамён с говядиной",
+      "description": "Рамён с говядиной",
+      "price": 2900.0,
+      "image": "https://wolt-menu-images-cdn.wolt.com/menu-images/5ea1c0c2005466b04dcc40a6/087429ba-4272-11ee-a9a2-3e3133b7d210_398acb38_95dd_11eb_ad72_a6bfc4435359______.jpeg",
+      "available": true,
+      "popular": true,
+      "local_image": "assets/41cef96c62cd8eb3788df371.webp"
+    },
+    {
+      "id": "42c172bf5ede47e53284d3bb",
+      "name": "Кокосовое молоко",
+      "description": "Добавка к вашему кофе\n",
+      "price": 250.0,
+      "image": "https://wolt-menu-images-cdn.wolt.com/menu-images/5fcf19c764ad4f5504c067db/7d62b4d0-9bab-11ed-b562-7665455d3cd5_150x150",
+      "available": true,
+      "popular": false,
+      "local_image": "assets/42c172bf5ede47e53284d3bb.webp"
+    },
+    {
+      "id": "42cabcf4ba489e239dcb583c",
+      "name": "Шоколад милк-шэйк",
+      "description": "Шоколад милк-шэйк",
+      "price": 1950.0,
+      "image": "https://imageproxy.wolt.com/assets/67bf518cf4c0e01be071d4af",
+      "available": true,
+      "popular": false,
+      "local_image": "assets/42cabcf4ba489e239dcb583c.webp"
+    },
+    {
+      "id": "42fa5e5e5b4b64a956febba6",
+      "name": "Клаб-сэндвич",
+      "description": "Американский двойной тост с ветчиной, курицей, помидорами, сыром, зеленым салатом, свежим огурцом и яйцом. Подается с соусом «Барбекю» и картофелем фри.",
+      "price": 4050.0,
+      "image": "https://wolt-menu-images-cdn.wolt.com/menu-images/5ea1c0c2005466b04dcc40a6/087f880a-4272-11ee-a9a2-3e3133b7d210_4cc1b7a6_9561_11eb_90ca_2669b4b7cd7f_____________.jpeg",
+      "available": true,
+      "popular": false,
+      "local_image": "assets/42fa5e5e5b4b64a956febba6.webp"
+    },
+    {
+      "id": "477bf69706b89fcd2aab26d7",
+      "name": "Салат со свеклой и запечённой тыквой",
+      "description": "Салат со свеклой и запечённой тыквой",
+      "price": 3500.0,
+      "image": "https://wolt-menu-images-cdn.wolt.com/menu-images/5ea1c0c2005466b04dcc40a6/086ce678-4272-11ee-a9a2-3e3133b7d210_7e9777a0_9563_11eb_a9b4_2ad18fdc745c____________________________________.jpeg",
+      "available": true,
+      "popular": false,
+      "local_image": "assets/477bf69706b89fcd2aab26d7.webp"
+    },
+    {
+      "id": "47fea8d678cbff8e6a7d1c13",
+      "name": "Куриное фрикасе с овощами",
+      "description": "",
+      "price": 3800.0,
+      "image": "https://imageproxy.wolt.com/assets/6a4f32bd036cbdf8f0b73bbc",
+      "available": true,
+      "popular": false,
+      "local_image": "assets/47fea8d678cbff8e6a7d1c13.webp"
+    },
+    {
+      "id": "48cb4eddc2ba86fd0928981c",
+      "name": "Оджахури",
+      "description": "",
+      "price": 3700.0,
+      "image": "https://wolt-menu-images-cdn.wolt.com/menu-images/5ea1c0c2005466b04dcc40a6/4e9fba96-e211-11ee-a688-ee7fc8dd9626_dsc00117.jpg",
+      "available": true,
+      "popular": false,
+      "local_image": "assets/48cb4eddc2ba86fd0928981c.webp"
+    },
+    {
+      "id": "499a21008cd1a41b4e759f3b",
+      "name": "Чечевичный",
+      "description": "Чечевичный",
+      "price": 1600.0,
+      "image": "https://wolt-menu-images-cdn.wolt.com/menu-images/5ea1c0c2005466b04dcc40a6/0875d594-4272-11ee-a9a2-3e3133b7d210_85819398_8592_11ea_89fe_0a58646a5b08____________.jpeg",
+      "available": true,
+      "popular": false,
+      "local_image": "assets/499a21008cd1a41b4e759f3b.webp"
+    },
+    {
+      "id": "49d2933332171df251a24948",
+      "name": "Кейк попс",
+      "description": "",
+      "price": 770.0,
+      "image": "https://imageproxy.wolt.com/assets/67be9e76f4c0e01be071a751",
+      "available": true,
+      "popular": false,
+      "local_image": "assets/49d2933332171df251a24948.webp"
+    },
+    {
+      "id": "4af7690768529a98d78992d0",
+      "name": "Солянка",
+      "description": "Солянка",
+      "price": 2150.0,
+      "image": "https://wolt-menu-images-cdn.wolt.com/menu-images/5ea1c0c2005466b04dcc40a6/08781caa-4272-11ee-a9a2-3e3133b7d210_98c9b098_8592_11ea_8795_0a58646a5806____________.jpeg",
+      "available": true,
+      "popular": true,
+      "local_image": "assets/4af7690768529a98d78992d0.webp"
+    },
+    {
+      "id": "4afb4db4ecd8b1a878f7616a",
+      "name": "Греческий салат",
+      "description": "Греческий салат",
+      "price": 3600.0,
+      "image": "https://imageproxy.wolt.com/assets/67d296928df525635d5e6c21",
+      "available": true,
+      "popular": false,
+      "local_image": "assets/4afb4db4ecd8b1a878f7616a.webp"
+    },
+    {
+      "id": "4bfa8bbb906e75bc4f254676",
+      "name": "Медовый торт",
+      "description": "Медовый торт",
+      "price": 2300.0,
+      "image": "https://wolt-menu-images-cdn.wolt.com/menu-images/5ea1c0c2005466b04dcc40a6/0902bac2-4272-11ee-b66e-7ae07e7a93eb_c7d6a2b6_95df_11eb_9bc6_a6bfc4435359______________________.jpeg",
+      "available": true,
+      "popular": false,
+      "local_image": "assets/4bfa8bbb906e75bc4f254676.webp"
+    },
+    {
+      "id": "4c938286c746f8c27f94add6",
+      "name": "Торт Ежевичный",
+      "description": "Торт Ежевичный",
+      "price": 2400.0,
+      "image": "https://imageproxy.wolt.com/assets/67b1c3742c28ca1ef7f4c47f",
+      "available": true,
+      "popular": false,
+      "local_image": "assets/4c938286c746f8c27f94add6.webp"
+    },
+    {
+      "id": "4c9f1abfaf073a9b65f90a51",
+      "name": "Фрут Микс",
+      "description": "Фрут Микс",
+      "price": 1950.0,
+      "image": "https://wolt-menu-images-cdn.wolt.com/menu-images/5ea1c0c2005466b04dcc40a6/08e217c2-4272-11ee-b66e-7ae07e7a93eb_983aafd0_8590_11ea_a903_0a58646a5707_______________.jpeg",
+      "available": true,
+      "popular": false,
+      "local_image": "assets/4c9f1abfaf073a9b65f90a51.webp"
+    },
+    {
+      "id": "4d14be607ca6e9cd64b78918",
+      "name": "Чизкейк испанский",
+      "description": "Чизкейк испанский",
+      "price": 2700.0,
+      "image": "https://imageproxy.wolt.com/assets/67d287048df525635d5e6a24",
+      "available": true,
+      "popular": false,
+      "local_image": "assets/4d14be607ca6e9cd64b78918.webp"
+    },
+    {
+      "id": "5221d4c0c4829a9c48bef9dd",
+      "name": "Хлебная корзина",
+      "description": "Хлебная корзина",
+      "price": 1080.0,
+      "image": "https://wolt-menu-images-cdn.wolt.com/menu-images/5ea1c0c2005466b04dcc40a6/089c2aa0-4272-11ee-a9a2-3e3133b7d210_1944329a_d9c1_11ed_a2bb_ba814c0f2b5a_dsc01073.jpeg",
+      "available": true,
+      "popular": false,
+      "local_image": "assets/5221d4c0c4829a9c48bef9dd.webp"
+    },
+    {
+      "id": "5299943111a62c2c7cc79040",
+      "name": "Кофе \"Латте\" (480 мл.)",
+      "description": "Эспрессо, молоко, взбитое на пару и немного молочной пены",
+      "price": 1550.0,
+      "image": "https://wolt-menu-images-cdn.wolt.com/menu-images/5ea1c0c2005466b04dcc40a6/08aa6fb6-4272-11ee-a9a2-3e3133b7d210_4f7eeb46_9569_11eb_abc1_d6a51a6c6bd6______.jpeg",
+      "available": true,
+      "popular": false,
+      "local_image": "assets/5299943111a62c2c7cc79040.webp"
+    },
+    {
+      "id": "54c0d7a95c24a39f6e565691",
+      "name": "вафельная трубочка",
+      "description": "",
+      "price": 1050.0,
+      "image": "https://imageproxy.wolt.com/assets/67b4686760383b239796efb4",
+      "available": true,
+      "popular": false,
+      "local_image": "assets/54c0d7a95c24a39f6e565691.webp"
+    },
+    {
+      "id": "557cf7f2a7d53a6011f6aa07",
+      "name": "Мексиканская",
+      "description": "",
+      "price": 4100.0,
+      "image": "https://imageproxy.wolt.com/assets/6a4f331569da161c0fd800f9",
+      "available": true,
+      "popular": false,
+      "local_image": "assets/557cf7f2a7d53a6011f6aa07.webp"
+    },
+    {
+      "id": "5b0c9dd93a8387f5e0d291f3",
+      "name": "Бургер с котлетой из грудки цыпленка",
+      "description": "Куриная котлета, булочка для гамбургера,\nлистья салата, помидоры,огурцы маринованные.Подается с картошкой фри.",
+      "price": 3100.0,
+      "image": "https://imageproxy.wolt.com/assets/67be9bf03b60946f71c9ffe0",
+      "available": true,
+      "popular": true,
+      "local_image": "assets/5b0c9dd93a8387f5e0d291f3.webp"
+    },
+    {
+      "id": "5de5ffe97a23bc1bb7fe9172",
+      "name": "Классический какао",
+      "description": "Классический какао",
+      "price": 1400.0,
+      "image": "https://wolt-menu-images-cdn.wolt.com/menu-images/5ea1c0c2005466b04dcc40a6/08c47ed8-4272-11ee-b66e-7ae07e7a93eb_8c4bb30a_955b_11eb_a5b5_ca67be6dc4d5______________________________.jpeg",
+      "available": true,
+      "popular": false,
+      "local_image": "assets/5de5ffe97a23bc1bb7fe9172.webp"
+    },
+    {
+      "id": "5e10d59c439167966c7bfea8",
+      "name": "Яблочный шртудель",
+      "description": "Яблочный шртудель",
+      "price": 2100.0,
+      "image": "https://imageproxy.wolt.com/assets/67c0081810329e72116c5aeb",
+      "available": true,
+      "popular": false,
+      "local_image": "assets/5e10d59c439167966c7bfea8.webp"
+    },
+    {
+      "id": "5e9abd9ba48d998b77394579",
+      "name": "Цезарь с курицей",
+      "description": "Маринованная грудка цыпленка на листьях салата айсберг. Заправка на основе анчоусов, каперсов, чеснока",
+      "price": 3800.0,
+      "image": "https://wolt-menu-images-cdn.wolt.com/menu-images/5ea1c0c2005466b04dcc40a6/0866b6cc-4272-11ee-a9a2-3e3133b7d210_36848c28_9563_11eb_a3e3_d6a51a6c6bd6_______________________.jpeg",
+      "available": true,
+      "popular": false,
+      "local_image": "assets/5e9abd9ba48d998b77394579.webp"
+    },
+    {
+      "id": "5f23909f64dbc4032034f10d",
+      "name": "Молоко",
+      "description": "Молоко",
+      "price": 0.0,
+      "image": "https://wolt-menu-images-cdn.wolt.com/menu-images/5fcf19c764ad4f5504c067db/7d62b4d0-9bab-11ed-b562-7665455d3cd5_150x150",
+      "available": true,
+      "popular": false,
+      "local_image": "assets/5f23909f64dbc4032034f10d.webp"
+    },
+    {
+      "id": "62007c5fa58654476e608220",
+      "name": "Чизкейк карамель-фундук",
+      "description": "Чизкейк карамель-фундук",
+      "price": 2700.0,
+      "image": "https://wolt-menu-images-cdn.wolt.com/menu-images/5ea1c0c2005466b04dcc40a6/09133654-4272-11ee-b66e-7ae07e7a93eb_b81eb234_5fc3_11eb_9852_d6a6b4037cf8_47a9c416_d26c_454d_b449_ac57ae08d1e2.jpeg",
+      "available": true,
+      "popular": false,
+      "local_image": "assets/62007c5fa58654476e608220.webp"
+    },
+    {
+      "id": "625cedbe45f55dfa94f33850",
+      "name": "тако",
+      "description": "",
+      "price": 3700.0,
+      "image": "https://imageproxy.wolt.com/assets/67b483a88b08e2436d66fa65",
+      "available": true,
+      "popular": true,
+      "local_image": "assets/625cedbe45f55dfa94f33850.webp"
+    },
+    {
+      "id": "63d2245c2be2721cfebcf9af",
+      "name": "Овощи гриль",
+      "description": "Овощи гриль",
+      "price": 1900.0,
+      "image": "https://wolt-menu-images-cdn.wolt.com/menu-images/5ea1c0c2005466b04dcc40a6/0897eff8-4272-11ee-a9a2-3e3133b7d210_2e340f64_95e3_11eb_8b53_4e3cc2e2a30a____________.jpeg",
+      "available": true,
+      "popular": false,
+      "local_image": "assets/63d2245c2be2721cfebcf9af.webp"
+    },
+    {
+      "id": "66057b6ca1cc6cf6d91dd3dd",
+      "name": "Наггетсы куриные с фри",
+      "description": "Наггетсы куриные с фри",
+      "price": 3600.0,
+      "image": "https://imageproxy.wolt.com/assets/67d3fe5242ed77214030576f",
+      "available": true,
+      "popular": false,
+      "local_image": "assets/66057b6ca1cc6cf6d91dd3dd.webp"
+    },
+    {
+      "id": "6d2ca01542bb21013b75665e",
+      "name": "Итальянский завтрак",
+      "description": "Итальянский завтрак",
+      "price": 4050.0,
+      "image": "https://wolt-menu-images-cdn.wolt.com/menu-images/5ea1c0c2005466b04dcc40a6/054155f4-5a6a-11ef-9723-66629df3099a_dsc02055.jpg",
+      "available": true,
+      "popular": false,
+      "local_image": "assets/6d2ca01542bb21013b75665e.webp"
+    },
+    {
+      "id": "6dd5193fdc7c397476394745",
+      "name": "Гранолла с фруктами и йогуртом",
+      "description": "Гранолла с фруктами и йогуртом",
+      "price": 2600.0,
+      "image": "https://wolt-menu-images-cdn.wolt.com/menu-images/5ea1c0c2005466b04dcc40a6/0856cf32-4272-11ee-a9a2-3e3133b7d210_181116d8_9560_11eb_b330_9a5f03cb1fc8________.jpeg",
+      "available": true,
+      "popular": false,
+      "local_image": "assets/6dd5193fdc7c397476394745.webp"
+    },
+    {
+      "id": "703b5daa0e5faf7a788c0959",
+      "name": "эклер",
+      "description": "",
+      "price": 1150.0,
+      "image": "https://imageproxy.wolt.com/assets/68d4410d66c47a763c3d5e8c",
+      "available": true,
+      "popular": false,
+      "local_image": "assets/703b5daa0e5faf7a788c0959.webp"
+    },
+    {
+      "id": "726d3ae8e41a3d15e6d4818e",
+      "name": "Фундучное молоко",
+      "description": "Добавка к вашему кофе\n",
+      "price": 250.0,
+      "image": "https://wolt-menu-images-cdn.wolt.com/menu-images/5fcf19c764ad4f5504c067db/7d62b4d0-9bab-11ed-b562-7665455d3cd5_150x150",
+      "available": true,
+      "popular": false,
+      "local_image": "assets/726d3ae8e41a3d15e6d4818e.webp"
+    },
+    {
+      "id": "75d14047ed167bbcc42c56ac",
+      "name": "Флэт Уайт",
+      "description": "Двойной ристретто с подогретым молоком и небольшим количеством молочной пены.",
+      "price": 1090.0,
+      "image": "https://wolt-menu-images-cdn.wolt.com/menu-images/5ea1c0c2005466b04dcc40a6/08a830f2-4272-11ee-a9a2-3e3133b7d210_1fac1876_9569_11eb_9f2e_0e8a0518b341__________.jpeg",
+      "available": true,
+      "popular": false,
+      "local_image": "assets/75d14047ed167bbcc42c56ac.webp"
+    },
+    {
+      "id": "786b9aafc6818d34348ec531",
+      "name": "Венские вафли с мороженым и ягодами",
+      "description": "",
+      "price": 3500.0,
+      "image": null,
+      "available": true,
+      "popular": false
+    },
+    {
+      "id": "7964dc30fc411def0c38383c",
+      "name": "Раф солёная карамель",
+      "description": "Раф солёная карамель",
+      "price": 1800.0,
+      "image": "https://wolt-menu-images-cdn.wolt.com/menu-images/5ea1c0c2005466b04dcc40a6/08d8cc30-4272-11ee-b66e-7ae07e7a93eb_899f6cba_955a_11eb_a329_ca67be6dc4d5_____________________________________________________.jpeg",
+      "available": true,
+      "popular": false,
+      "local_image": "assets/7964dc30fc411def0c38383c.webp"
+    },
+    {
+      "id": "796f225a4dcff8e91900eafb",
+      "name": "Салат с семгой и яйцом пашот",
+      "description": "Салат с семгой и яйцом пашот",
+      "price": 4100.0,
+      "image": "https://wolt-menu-images-cdn.wolt.com/menu-images/5ea1c0c2005466b04dcc40a6/08682782-4272-11ee-a9a2-3e3133b7d210_1ad04d3c_9563_11eb_8428_dadc9ba373f9_____________________________.jpeg",
+      "available": true,
+      "popular": false,
+      "local_image": "assets/796f225a4dcff8e91900eafb.webp"
+    },
+    {
+      "id": "79bc42c2007a0d1dd9fd2870",
+      "name": "Удон с говядиной",
+      "description": "Удон с говядиной",
+      "price": 3600.0,
+      "image": "https://imageproxy.wolt.com/assets/67be9b517d14106f0111741b",
+      "available": true,
+      "popular": false,
+      "local_image": "assets/79bc42c2007a0d1dd9fd2870.webp"
+    },
+    {
+      "id": "7c8dafdbc1d41c550eefed70",
+      "name": "Сырники домашние",
+      "description": "Сырники домашние",
+      "price": 3500.0,
+      "image": "https://wolt-menu-images-cdn.wolt.com/menu-images/5ea1c0c2005466b04dcc40a6/085e908c-4272-11ee-a9a2-3e3133b7d210_1fba5304_cd63_11ec_9db7_9222cf0b2f58________.jpeg",
+      "available": true,
+      "popular": false,
+      "local_image": "assets/7c8dafdbc1d41c550eefed70.webp"
+    },
+    {
+      "id": "7c9734da78291d46c556457b",
+      "name": "Жареный рис с овощами",
+      "description": "Рис, обжаренная фасоль, вареная морковь.",
+      "price": 900.0,
+      "image": "https://wolt-menu-images-cdn.wolt.com/menu-images/5ea1c0c2005466b04dcc40a6/089e31d8-4272-11ee-a9a2-3e3133b7d210_ec643e2e_95e2_11eb_b712_169538425c83_______________.jpeg",
+      "available": true,
+      "popular": false,
+      "local_image": "assets/7c9734da78291d46c556457b.webp"
+    },
+    {
+      "id": "7cbf32663c7aba572319c8ec",
+      "name": "Торт Киндер",
+      "description": "",
+      "price": 2400.0,
+      "image": "https://imageproxy.wolt.com/assets/67be9d207d14106f01117429",
+      "available": true,
+      "popular": false,
+      "local_image": "assets/7cbf32663c7aba572319c8ec.webp"
+    },
+    {
+      "id": "81c1ac9d3489d7659f791c33",
+      "name": "корпусное пирожное манго",
+      "description": "",
+      "price": 2050.0,
+      "image": "https://imageproxy.wolt.com/assets/67be9ed17d14106f01117438",
+      "available": true,
+      "popular": false,
+      "local_image": "assets/81c1ac9d3489d7659f791c33.webp"
+    },
+    {
+      "id": "81c9c7ce0bb948ad29ddc509",
+      "name": "Блин с яйцом и зелёным луком",
+      "description": "Блин с яйцом и зелёным луком",
+      "price": 2100.0,
+      "image": "https://wolt-menu-images-cdn.wolt.com/menu-images/5ea1c0c2005466b04dcc40a6/08641c78-4272-11ee-a9a2-3e3133b7d210_b5564926_cd5f_11ec_8c40_8a761673fa6d______________________________.jpeg",
+      "available": true,
+      "popular": false,
+      "local_image": "assets/81c9c7ce0bb948ad29ddc509.webp"
+    },
+    {
+      "id": "8410e8c729a27903afde5140",
+      "name": "Филадельфия",
+      "description": "",
+      "price": 4500.0,
+      "image": "https://imageproxy.wolt.com/assets/6a4f330c69da161c0fd800f7",
+      "available": true,
+      "popular": false,
+      "local_image": "assets/8410e8c729a27903afde5140.webp"
+    },
+    {
+      "id": "8671ebf67ef4a6b52497cdea",
+      "name": "Круассан миндальный",
+      "description": "Круассан миндальный",
+      "price": 1690.0,
+      "image": "https://imageproxy.wolt.com/assets/68d44071b79b92e0a853ee5e",
+      "available": true,
+      "popular": false,
+      "local_image": "assets/8671ebf67ef4a6b52497cdea.webp"
+    },
+    {
+      "id": "86feef1c373811e5b9924e32",
+      "name": "Чизкейк черничный",
+      "description": "",
+      "price": 2700.0,
+      "image": "https://imageproxy.wolt.com/assets/67b197d62c28ca1ef7f4c2c8",
+      "available": true,
+      "popular": false,
+      "local_image": "assets/86feef1c373811e5b9924e32.webp"
+    },
+    {
+      "id": "885276fcf915e8a78ece903a",
+      "name": "Клюквенно-медовый",
+      "description": "Клюквенно-медовый",
+      "price": 1950.0,
+      "image": "https://wolt-menu-images-cdn.wolt.com/menu-images/5ea1c0c2005466b04dcc40a6/08b89334-4272-11ee-b66e-7ae07e7a93eb_d90f2bc6_8883_11ea_944c_0a58646bd708_dsc_4241.jpeg",
+      "available": true,
+      "popular": false,
+      "local_image": "assets/885276fcf915e8a78ece903a.webp"
+    },
+    {
+      "id": "88a04ab4fdc8ed471bbb6196",
+      "name": "Имбирный чай",
+      "description": "Имбирный чай",
+      "price": 1950.0,
+      "image": "https://wolt-menu-images-cdn.wolt.com/menu-images/5ea1c0c2005466b04dcc40a6/08c1ceb8-4272-11ee-b66e-7ae07e7a93eb_ac06ecd8_1bc4_11ec_a47c_b28f4c32b009_dsc_5502.jpeg",
+      "available": true,
+      "popular": false,
+      "local_image": "assets/88a04ab4fdc8ed471bbb6196.webp"
+    },
+    {
+      "id": "8a41f83f64db5e61bdad00ed",
+      "name": "Пицца Колбасная",
+      "description": "Сервелат, сыр Моцареллa, соус томатный.",
+      "price": 4000.0,
+      "image": "https://wolt-menu-images-cdn.wolt.com/menu-images/5ea1c0c2005466b04dcc40a6/08355da2-4272-11ee-a9a2-3e3133b7d210_7644dbbc_955c_11eb_9daf_5ee1c9e7d238________________.jpeg",
+      "available": true,
+      "popular": false,
+      "local_image": "assets/8a41f83f64db5e61bdad00ed.webp"
+    },
+    {
+      "id": "8e4881aa191ec431bab4e8c4",
+      "name": "Фисташковый рулет",
+      "description": "Безе малино-фисташковое.",
+      "price": 2900.0,
+      "image": "https://wolt-menu-images-cdn.wolt.com/menu-images/5ea1c0c2005466b04dcc40a6/0918b296-4272-11ee-b66e-7ae07e7a93eb_47e6467a_8595_11ea_a2f4_0a58646a6706___________________.jpeg",
+      "available": true,
+      "popular": false,
+      "local_image": "assets/8e4881aa191ec431bab4e8c4.webp"
+    },
+    {
+      "id": "912e0e20a93c215bd0d79a66",
+      "name": "Цезарь с креветками",
+      "description": "Креветки на листьях салата айсберг. Заправка на основе анчоусов, каперсов, чеснока",
+      "price": 4100.0,
+      "image": "https://imageproxy.wolt.com/assets/67be9a20f4c0e01be071a723",
+      "available": true,
+      "popular": false,
+      "local_image": "assets/912e0e20a93c215bd0d79a66.webp"
+    },
+    {
+      "id": "945b150b6160def258c898e5",
+      "name": "Банановый милк-шэйк",
+      "description": "Банановый милк-шэйк",
+      "price": 1950.0,
+      "image": "https://imageproxy.wolt.com/assets/67bf5172f4c0e01be071d4ae",
+      "available": true,
+      "popular": false,
+      "local_image": "assets/945b150b6160def258c898e5.webp"
+    },
+    {
+      "id": "970fcfc6886b35a81325d7cd",
+      "name": "Марокканский",
+      "description": "Марокканский",
+      "price": 1950.0,
+      "image": "https://wolt-menu-images-cdn.wolt.com/menu-images/5ea1c0c2005466b04dcc40a6/08bac2f8-4272-11ee-b66e-7ae07e7a93eb_b8811644_8883_11ea_b46c_0a58646a701b_dsc_4215.jpeg",
+      "available": true,
+      "popular": false,
+      "local_image": "assets/970fcfc6886b35a81325d7cd.webp"
+    },
+    {
+      "id": "983445dde1e18c049020cfaf",
+      "name": "Суп грибной",
+      "description": "Суп грибной",
+      "price": 1900.0,
+      "image": "https://wolt-menu-images-cdn.wolt.com/menu-images/5ea1c0c2005466b04dcc40a6/4d7031b0-5a6a-11ef-8844-c62212a104f1_dsc02154__1_.jpg",
+      "available": true,
+      "popular": false,
+      "local_image": "assets/983445dde1e18c049020cfaf.webp"
+    },
+    {
+      "id": "9a11004e86e9b92021a4a5ac",
+      "name": "Ирландский крем",
+      "description": "Ирландский крем",
+      "price": 100.0,
+      "image": "https://wolt-menu-images-cdn.wolt.com/menu-images/5fcf19c764ad4f5504c067db/7d62b4d0-9bab-11ed-b562-7665455d3cd5_150x150",
+      "available": true,
+      "popular": false,
+      "local_image": "assets/9a11004e86e9b92021a4a5ac.webp"
+    },
+    {
+      "id": "9a3a79019547ddbcddcb0c50",
+      "name": "Клубника милк-шэйк",
+      "description": "Клубника милк-шэйк",
+      "price": 1950.0,
+      "image": "https://imageproxy.wolt.com/assets/67bf51a07d14106f0111a937",
+      "available": true,
+      "popular": false,
+      "local_image": "assets/9a3a79019547ddbcddcb0c50.webp"
+    },
+    {
+      "id": "9ba448f888c84e3898e13cce",
+      "name": "Мёд",
+      "description": "Мёд",
+      "price": 100.0,
+      "image": "https://wolt-menu-images-cdn.wolt.com/menu-images/5fcf19c764ad4f5504c067db/7d62b4d0-9bab-11ed-b562-7665455d3cd5_150x150",
+      "available": true,
+      "popular": false,
+      "local_image": "assets/9ba448f888c84e3898e13cce.webp"
+    },
+    {
+      "id": "a4f93917ea0b6de56585b6a5",
+      "name": "каша пшенная",
+      "description": "",
+      "price": 1500.0,
+      "image": "https://imageproxy.wolt.com/assets/67be98ebf4c0e01be071a71a",
+      "available": true,
+      "popular": false,
+      "local_image": "assets/a4f93917ea0b6de56585b6a5.webp"
+    },
+    {
+      "id": "a5f33d248ce7a49053e6f31b",
+      "name": "Удон с курицей",
+      "description": "Удон с курицей",
+      "price": 3400.0,
+      "image": "https://imageproxy.wolt.com/assets/67be9b297d14106f0111741a",
+      "available": true,
+      "popular": false,
+      "local_image": "assets/a5f33d248ce7a49053e6f31b.webp"
+    },
+    {
+      "id": "a64592b8b088f80ea5ae3ed8",
+      "name": "Круассан шоколадный",
+      "description": "Круассан шоколадный",
+      "price": 1690.0,
+      "image": "https://wolt-menu-images-cdn.wolt.com/menu-images/5ea1c0c2005466b04dcc40a6/08f6cfb4-4272-11ee-b66e-7ae07e7a93eb_e4a7e9fc_aceb_11ed_a922_c2cb2d26fd3c_dsc04926.jpeg",
+      "available": true,
+      "popular": false,
+      "local_image": "assets/a64592b8b088f80ea5ae3ed8.webp"
+    },
+    {
+      "id": "a9b5f64d0fa06d9ae6e27666",
+      "name": "Том ям",
+      "description": "",
+      "price": 4300.0,
+      "image": "https://imageproxy.wolt.com/assets/6a4f32ee69da161c0fd800eb",
+      "available": true,
+      "popular": true,
+      "local_image": "assets/a9b5f64d0fa06d9ae6e27666.webp"
+    },
+    {
+      "id": "ac3d156221cf08d74931b511",
+      "name": "Блинчик с курицей и грибами",
+      "description": "Блинчик с курицей и грибами",
+      "price": 2400.0,
+      "image": "https://wolt-menu-images-cdn.wolt.com/menu-images/5ea1c0c2005466b04dcc40a6/084cc06e-4272-11ee-a9a2-3e3133b7d210_a21ba612_cd5f_11ec_a345_8a761673fa6d__________________________.jpeg",
+      "available": true,
+      "popular": false,
+      "local_image": "assets/ac3d156221cf08d74931b511.webp"
+    },
+    {
+      "id": "ad098361fa7713f1cc70c5ed",
+      "name": "пицца с курицей и сырным соусом",
+      "description": "",
+      "price": 3900.0,
+      "image": "https://wolt-menu-images-cdn.wolt.com/menu-images/5ea1c0c2005466b04dcc40a6/dde98ccc-e1df-11ee-ab2c-8ed716923dbe_dsc00272.jpg",
+      "available": true,
+      "popular": false,
+      "local_image": "assets/ad098361fa7713f1cc70c5ed.webp"
+    },
+    {
+      "id": "ad373330b5d02866dd323269",
+      "name": "Морс ягодный (480 мл.)",
+      "description": "Морс из ягодного ассорти",
+      "price": 1100.0,
+      "image": "https://wolt-menu-images-cdn.wolt.com/menu-images/5ea1c0c2005466b04dcc40a6/08cc1c06-4272-11ee-b66e-7ae07e7a93eb_a309cbb6_95df_11eb_bac3_760a588a4700_____________.jpeg",
+      "available": true,
+      "popular": false,
+      "local_image": "assets/ad373330b5d02866dd323269.webp"
+    },
+    {
+      "id": "ae7f68b8037cef05b967d9eb",
+      "name": "Корица молотая",
+      "description": "Корица молотая",
+      "price": 0.0,
+      "image": "https://wolt-menu-images-cdn.wolt.com/menu-images/5fcf19c764ad4f5504c067db/7d62b4d0-9bab-11ed-b562-7665455d3cd5_150x150",
+      "available": true,
+      "popular": false,
+      "local_image": "assets/ae7f68b8037cef05b967d9eb.webp"
+    },
+    {
+      "id": "af32e2992e93fb14a63012ee",
+      "name": "Ирландский Раф",
+      "description": "Эспрессо, сливки, сироп, корица.",
+      "price": 1800.0,
+      "image": "https://wolt-menu-images-cdn.wolt.com/menu-images/5ea1c0c2005466b04dcc40a6/08da2ddc-4272-11ee-b66e-7ae07e7a93eb_3de03544_8885_11ea_99b3_0a58646bd20a_dsc_4377.jpeg",
+      "available": true,
+      "popular": false,
+      "local_image": "assets/af32e2992e93fb14a63012ee.webp"
+    },
+    {
+      "id": "b05987d0216056f416d83072",
+      "name": "4 сезона",
+      "description": "4 сезона",
+      "price": 4100.0,
+      "image": "https://wolt-menu-images-cdn.wolt.com/menu-images/5ea1c0c2005466b04dcc40a6/0832f990-4272-11ee-a9a2-3e3133b7d210_19e74516_955d_11eb_bd7b_fe7953548ced_______4_______.jpeg",
+      "available": true,
+      "popular": false,
+      "local_image": "assets/b05987d0216056f416d83072.webp"
+    },
+    {
+      "id": "b1920a792591d91148426b52",
+      "name": "Тальятелле  с креветками",
+      "description": "Тальятелле  с креветками",
+      "price": 4300.0,
+      "image": "https://wolt-menu-images-cdn.wolt.com/menu-images/5ea1c0c2005466b04dcc40a6/08704d4a-4272-11ee-a9a2-3e3133b7d210_c10eb646_9565_11eb_bdc8_1e99825c00ff________________________.jpeg",
+      "available": true,
+      "popular": false,
+      "local_image": "assets/b1920a792591d91148426b52.webp"
+    },
+    {
+      "id": "b1e16e30e9ba34873676d245",
+      "name": "Вода",
+      "description": "Тассай 500 мл",
+      "price": 700.0,
+      "image": "https://wolt-menu-images-cdn.wolt.com/menu-images/5ea1c0c2005466b04dcc40a6/08e96e3c-4272-11ee-b66e-7ae07e7a93eb_cy873s2oncj3ipd2zva9",
+      "available": true,
+      "popular": false,
+      "local_image": "assets/b1e16e30e9ba34873676d245.webp"
+    },
+    {
+      "id": "b4bbe97da3839f5894d7ea52",
+      "name": "Молодой картофель",
+      "description": "Молодой картофель",
+      "price": 1000.0,
+      "image": "https://wolt-menu-images-cdn.wolt.com/menu-images/5ea1c0c2005466b04dcc40a6/0898f33a-4272-11ee-a9a2-3e3133b7d210_1a564ff8_886e_11ea_833e_0a58646bcd16____________________.jpeg",
+      "available": true,
+      "popular": false,
+      "local_image": "assets/b4bbe97da3839f5894d7ea52.webp"
+    },
+    {
+      "id": "b55c8c90144b0ca97f7b5b98",
+      "name": "Хэшбраун с семгой и яйцом пашот",
+      "description": "",
+      "price": 3100.0,
+      "image": "https://imageproxy.wolt.com/assets/6a4f32e569da161c0fd800ea",
+      "available": true,
+      "popular": false,
+      "local_image": "assets/b55c8c90144b0ca97f7b5b98.webp"
+    },
+    {
+      "id": "b632e25f450b54547462b6ca",
+      "name": "Кофе \"Капучино\" (480 мл.)",
+      "description": "Эспрессо, молоко, взбитое на пару и плотная молочная пена",
+      "price": 1550.0,
+      "image": "https://wolt-menu-images-cdn.wolt.com/menu-images/5ea1c0c2005466b04dcc40a6/08ab7bae-4272-11ee-a9a2-3e3133b7d210_2ca960e2_9569_11eb_a40c_2669b4b7cd7f________________________.jpeg",
+      "available": true,
+      "popular": false,
+      "local_image": "assets/b632e25f450b54547462b6ca.webp"
+    },
+    {
+      "id": "b85801bae2a1a87edd8f9dfc",
+      "name": "Попкорн из курицы",
+      "description": "Попкорн из курицы",
+      "price": 4050.0,
+      "image": "https://imageproxy.wolt.com/assets/67c00a1710329e72116c5b28",
+      "available": true,
+      "popular": false,
+      "local_image": "assets/b85801bae2a1a87edd8f9dfc.webp"
+    },
+    {
+      "id": "bb8ae0cfcde8119de859bc76",
+      "name": "Королевский омлет с курицей и грибами",
+      "description": "Омлет с шампиньонами, сыром и куриным филе, соус «Барбекю» и тосты.",
+      "price": 2700.0,
+      "image": "https://imageproxy.wolt.com/assets/67be97f13b60946f71c9ffc1",
+      "available": true,
+      "popular": false,
+      "local_image": "assets/bb8ae0cfcde8119de859bc76.webp"
+    },
+    {
+      "id": "bc2b0043f58e8a91b0c00e4c",
+      "name": "Пицца болоньез",
+      "description": "Пицца болоньез",
+      "price": 4100.0,
+      "image": "https://wolt-menu-images-cdn.wolt.com/menu-images/5ea1c0c2005466b04dcc40a6/080338b8-4272-11ee-a9a2-3e3133b7d210_2c0ac2aa_1bd0_11ec_adb7_764386949495_dsc_5302.jpeg",
+      "available": true,
+      "popular": false,
+      "local_image": "assets/bc2b0043f58e8a91b0c00e4c.webp"
+    },
+    {
+      "id": "be8e2881d287873cab12133b",
+      "name": "Облепиховый чай",
+      "description": "Облепиховый чай",
+      "price": 1950.0,
+      "image": "https://wolt-menu-images-cdn.wolt.com/menu-images/5ea1c0c2005466b04dcc40a6/08be66c4-4272-11ee-b66e-7ae07e7a93eb_b8ad1eee_1bc4_11ec_ad1b_ae8daad0411b_dsc_5508.jpeg",
+      "available": true,
+      "popular": false,
+      "local_image": "assets/be8e2881d287873cab12133b.webp"
+    },
+    {
+      "id": "bfcab227203b38057f1bed85",
+      "name": "Лимон",
+      "description": "Лимон",
+      "price": 100.0,
+      "image": "https://wolt-menu-images-cdn.wolt.com/menu-images/5fcf19c764ad4f5504c067db/7d62b4d0-9bab-11ed-b562-7665455d3cd5_150x150",
+      "available": true,
+      "popular": false,
+      "local_image": "assets/bfcab227203b38057f1bed85.webp"
+    },
+    {
+      "id": "bffd06cba0837d2bff2d3df7",
+      "name": "Творог с фруктами и йогуртом",
+      "description": "Творог с фруктами и йогуртом",
+      "price": 2700.0,
+      "image": "https://wolt-menu-images-cdn.wolt.com/menu-images/5ea1c0c2005466b04dcc40a6/0861f8e4-4272-11ee-a9a2-3e3133b7d210_3b823750_9560_11eb_a1a8_d2521aa88900_____________________________.jpeg",
+      "available": true,
+      "popular": false,
+      "local_image": "assets/bffd06cba0837d2bff2d3df7.webp"
+    },
+    {
+      "id": "c0efe01433ea7f551ce8ba70",
+      "name": "Миндальное молоко",
+      "description": "Добавка к вашему кофе\n",
+      "price": 250.0,
+      "image": "https://wolt-menu-images-cdn.wolt.com/menu-images/5fcf19c764ad4f5504c067db/7d62b4d0-9bab-11ed-b562-7665455d3cd5_150x150",
+      "available": true,
+      "popular": false,
+      "local_image": "assets/c0efe01433ea7f551ce8ba70.webp"
+    },
+    {
+      "id": "c15b561cf0ef2e3ad4361681",
+      "name": "Блинчик с жаренным бананом",
+      "description": "Блинчик с жаренным бананом",
+      "price": 2100.0,
+      "image": "https://wolt-menu-images-cdn.wolt.com/menu-images/5ea1c0c2005466b04dcc40a6/085141c0-4272-11ee-a9a2-3e3133b7d210_6f45ccc6_8591_11ea_84aa_0a586469be41_______________________.jpeg",
+      "available": true,
+      "popular": false,
+      "local_image": "assets/c15b561cf0ef2e3ad4361681.webp"
+    },
+    {
+      "id": "c2659a54d5fb0a628e7d8daa",
+      "name": "Фрапучино",
+      "description": "Эспрессо, молоко, мороженое, карамельный\nтопинг, взбитые сливки.",
+      "price": 2000.0,
+      "image": "https://wolt-menu-images-cdn.wolt.com/menu-images/5ea1c0c2005466b04dcc40a6/08b46b7e-4272-11ee-b66e-7ae07e7a93eb_6c6646e0_886e_11ea_b2fc_0a58646bd309__________.jpeg",
+      "available": true,
+      "popular": false,
+      "local_image": "assets/c2659a54d5fb0a628e7d8daa.webp"
+    },
+    {
+      "id": "c4b2d431130f79075f0e1677",
+      "name": "Курица по-тайски",
+      "description": "Курица по-тайски",
+      "price": 4000.0,
+      "image": "https://wolt-menu-images-cdn.wolt.com/menu-images/5ea1c0c2005466b04dcc40a6/089126fa-4272-11ee-a9a2-3e3133b7d210_68eecb78_cd5d_11ec_947c_a62b60876587_________________.jpeg",
+      "available": true,
+      "popular": true,
+      "local_image": "assets/c4b2d431130f79075f0e1677.webp"
+    },
+    {
+      "id": "c541d49c18b2c96375d09b96",
+      "name": "Салат с хрустящими баклажанами",
+      "description": "",
+      "price": 3300.0,
+      "image": "https://wolt-menu-images-cdn.wolt.com/menu-images/5ea1c0c2005466b04dcc40a6/d2139cfa-e1ec-11ee-8476-7a30eea3e795_dsc09706.jpg",
+      "available": true,
+      "popular": false,
+      "local_image": "assets/c541d49c18b2c96375d09b96.webp"
+    },
+    {
+      "id": "c5fdc4b531ef62432f8829f9",
+      "name": "Карамельный мокко",
+      "description": "Эспрессо, топпинг карамельный, 310мл\nмолоко и взбитые сливки.",
+      "price": 1700.0,
+      "image": "https://wolt-menu-images-cdn.wolt.com/menu-images/5ea1c0c2005466b04dcc40a6/08b68684-4272-11ee-b66e-7ae07e7a93eb_288d7f38_2497_11ee_a5c5_aab7057aa2a7_fullsizerender_20_04_20_06_55.jpg",
+      "available": true,
+      "popular": false,
+      "local_image": "assets/c5fdc4b531ef62432f8829f9.webp"
+    },
+    {
+      "id": "c7a0c61178d06dab77938752",
+      "name": "Паста карбонара с говядиной",
+      "description": "Паста карбонара с говядиной",
+      "price": 3600.0,
+      "image": "https://wolt-menu-images-cdn.wolt.com/menu-images/5ea1c0c2005466b04dcc40a6/083ab428-4272-11ee-a9a2-3e3133b7d210_96b3b39c_cd54_11ec_9fe2_5a2ebb73cc26____________________________.jpeg",
+      "available": true,
+      "popular": true,
+      "local_image": "assets/c7a0c61178d06dab77938752.webp"
+    },
+    {
+      "id": "cafff70a7e85fac74af61c9c",
+      "name": "сырный суп",
+      "description": "",
+      "price": 2150.0,
+      "image": "https://imageproxy.wolt.com/assets/68cc824b9f81778612412dd4",
+      "available": true,
+      "popular": false,
+      "local_image": "assets/cafff70a7e85fac74af61c9c.webp"
+    },
+    {
+      "id": "cb616f54f52e9ae617ea6ce3",
+      "name": "Вафля с  фруктами",
+      "description": "Вафля с соусом пломбир и фруктами",
+      "price": 3700.0,
+      "image": "https://imageproxy.wolt.com/assets/68d43ff266c47a763c3d5e81",
+      "available": true,
+      "popular": false,
+      "local_image": "assets/cb616f54f52e9ae617ea6ce3.webp"
+    },
+    {
+      "id": "cbe3610995ca5c574a87490e",
+      "name": "Капуста брокколи",
+      "description": "Капуста брокколи",
+      "price": 1000.0,
+      "image": "https://wolt-menu-images-cdn.wolt.com/menu-images/5ea1c0c2005466b04dcc40a6/089d2b44-4272-11ee-a9a2-3e3133b7d210_08e8b340_95e3_11eb_ad61_f606071ad57e________.jpeg",
+      "available": true,
+      "popular": false,
+      "local_image": "assets/cbe3610995ca5c574a87490e.webp"
+    },
+    {
+      "id": "cc00ad6a78134b42eb0f9811",
+      "name": "Круассан с копчёной говядиной",
+      "description": "Круассан с копчёной говядиной",
+      "price": 2200.0,
+      "image": "https://wolt-menu-images-cdn.wolt.com/menu-images/5ea1c0c2005466b04dcc40a6/08f1fd7c-4272-11ee-b66e-7ae07e7a93eb_db713f4c_1bc8_11ec_917a_fad826eee233_dsc_5427.jpeg",
+      "available": true,
+      "popular": false,
+      "local_image": "assets/cc00ad6a78134b42eb0f9811.webp"
+    },
+    {
+      "id": "ce56658183996561554078ed",
+      "name": "Малиновый СМУЗИ",
+      "description": "Малиновый СМУЗИ",
+      "price": 1950.0,
+      "image": "https://wolt-menu-images-cdn.wolt.com/menu-images/5ea1c0c2005466b04dcc40a6/08df72e2-4272-11ee-b66e-7ae07e7a93eb_a52246ae_8590_11ea_a667_0a58646a7009_______________.jpeg",
+      "available": true,
+      "popular": false,
+      "local_image": "assets/ce56658183996561554078ed.webp"
+    },
+    {
+      "id": "d3e50ee4c7f897ed712d7fc3",
+      "name": "Ежевика персик(480 мл.)",
+      "description": "Ананас консервированный, сироп ананас, мята, лимон, газировка собственного приготовления",
+      "price": 1800.0,
+      "image": "https://imageproxy.wolt.com/assets/67d2a3188df525635d5e6e89",
+      "available": true,
+      "popular": false,
+      "local_image": "assets/d3e50ee4c7f897ed712d7fc3.webp"
+    },
+    {
+      "id": "d464f85420ec9b441df3f209",
+      "name": "Фетучини с сёмгой",
+      "description": "Фетучини с сёмгой",
+      "price": 4300.0,
+      "image": "https://wolt-menu-images-cdn.wolt.com/menu-images/5ea1c0c2005466b04dcc40a6/083f6d6a-4272-11ee-a9a2-3e3133b7d210_7cc1abdc_9566_11eb_a1ef_b2d2784bfaf2__________________.jpeg",
+      "available": true,
+      "popular": false,
+      "local_image": "assets/d464f85420ec9b441df3f209.webp"
+    },
+    {
+      "id": "d7c18bd83d9a91928a3ee087",
+      "name": "Пицца с курицей и грибами",
+      "description": "Соус томатный, маринованные грибы, сыр Моцарелла.",
+      "price": 4000.0,
+      "image": "https://wolt-menu-images-cdn.wolt.com/menu-images/5ea1c0c2005466b04dcc40a6/0836bf6c-4272-11ee-a9a2-3e3133b7d210_9f516192_955c_11eb_bbd7_ca0d60587753__________________________.jpeg",
+      "available": true,
+      "popular": false,
+      "local_image": "assets/d7c18bd83d9a91928a3ee087.webp"
+    },
+    {
+      "id": "d849611aaf57470097e1293c",
+      "name": "Сок в ассортименте",
+      "description": "Сок в ассортименте",
+      "price": 880.0,
+      "image": "https://wolt-menu-images-cdn.wolt.com/menu-images/5ea1c0c2005466b04dcc40a6/08e77bd6-4272-11ee-b66e-7ae07e7a93eb_xvmovkqhdhaz6bsrz4fn",
+      "available": true,
+      "popular": false,
+      "local_image": "assets/d849611aaf57470097e1293c.webp"
+    },
+    {
+      "id": "dc2d131ea8a4ba5e72abca29",
+      "name": "Морс ягодный (1000 мл.)",
+      "description": "Морс из ягодного ассорти",
+      "price": 1900.0,
+      "image": "https://wolt-menu-images-cdn.wolt.com/menu-images/5ea1c0c2005466b04dcc40a6/08cc1c06-4272-11ee-b66e-7ae07e7a93eb_a309cbb6_95df_11eb_bac3_760a588a4700_____________.jpeg",
+      "available": true,
+      "popular": false,
+      "local_image": "assets/dc2d131ea8a4ba5e72abca29.webp"
+    },
+    {
+      "id": "dcfdf942387cd5356c0b7da4",
+      "name": "Королевский омлет с сыром и овощами",
+      "description": "Королевский омлет с сыром и овощами",
+      "price": 2350.0,
+      "image": "https://imageproxy.wolt.com/assets/67c0091f10329e72116c5b0e",
+      "available": true,
+      "popular": false,
+      "local_image": "assets/dcfdf942387cd5356c0b7da4.webp"
+    },
+    {
+      "id": "ddd458291454f9783cc42290",
+      "name": "Овсяное молоко",
+      "description": "Добавка к вашему кофе\n",
+      "price": 250.0,
+      "image": "https://wolt-menu-images-cdn.wolt.com/menu-images/5fcf19c764ad4f5504c067db/7d62b4d0-9bab-11ed-b562-7665455d3cd5_150x150",
+      "available": true,
+      "popular": false,
+      "local_image": "assets/ddd458291454f9783cc42290.webp"
+    },
+    {
+      "id": "decee5ba6b8087bac7f99c00",
+      "name": "Вареники с картошкой",
+      "description": "Вареники с картошкой",
+      "price": 2400.0,
+      "image": "https://wolt-menu-images-cdn.wolt.com/menu-images/5ea1c0c2005466b04dcc40a6/0843e930-4272-11ee-a9a2-3e3133b7d210_76661706_d9bf_11ed_bb01_4e511504cb44_dsc01351.jpeg",
+      "available": true,
+      "popular": true,
+      "local_image": "assets/decee5ba6b8087bac7f99c00.webp"
+    },
+    {
+      "id": "df187289f0ed197e88c69b6e",
+      "name": "Бефстроганов с картлфельными шариками",
+      "description": "",
+      "price": 3950.0,
+      "image": "https://imageproxy.wolt.com/assets/6a4f32d869da161c0fd800e7",
+      "available": true,
+      "popular": false,
+      "local_image": "assets/df187289f0ed197e88c69b6e.webp"
+    },
+    {
+      "id": "dfc8450a0b49aba04bf5e03f",
+      "name": "Бургер в сливочном соусе",
+      "description": "Подается с картошкой фри",
+      "price": 3850.0,
+      "image": null,
+      "available": true,
+      "popular": false
+    },
+    {
+      "id": "e02cff5295bddc90e0e858ca",
+      "name": "Арахисовый латте",
+      "description": "Эспрессо, молоко, паста арахисовая.",
+      "price": 1800.0,
+      "image": "https://wolt-menu-images-cdn.wolt.com/menu-images/5ea1c0c2005466b04dcc40a6/08d3d734-4272-11ee-b66e-7ae07e7a93eb_57a8a30c_955a_11eb_b66b_160f27536a4f_____________________________________________________.jpeg",
+      "available": true,
+      "popular": false,
+      "local_image": "assets/e02cff5295bddc90e0e858ca.webp"
+    },
+    {
+      "id": "e060d12291798875a159493b",
+      "name": "Дополнительный шот эспрессо",
+      "description": "Добавляется сразу в напиток",
+      "price": 200.0,
+      "image": "https://wolt-menu-images-cdn.wolt.com/menu-images/5fcf19c764ad4f5504c067db/7d62b4d0-9bab-11ed-b562-7665455d3cd5_150x150",
+      "available": true,
+      "popular": false,
+      "local_image": "assets/e060d12291798875a159493b.webp"
+    },
+    {
+      "id": "e23799f1654df0e961f2b7cc",
+      "name": "Блинчики с вареной сгущенкой и бананом",
+      "description": "",
+      "price": 2150.0,
+      "image": "https://imageproxy.wolt.com/assets/6a4f32ca69da161c0fd800e5",
+      "available": true,
+      "popular": false,
+      "local_image": "assets/e23799f1654df0e961f2b7cc.webp"
+    },
+    {
+      "id": "e28bf4aba8bc550498d0da70",
+      "name": "Банан",
+      "description": "Банан",
+      "price": 50.0,
+      "image": "https://wolt-menu-images-cdn.wolt.com/menu-images/5fcf19c764ad4f5504c067db/7d62b4d0-9bab-11ed-b562-7665455d3cd5_150x150",
+      "available": true,
+      "popular": false,
+      "local_image": "assets/e28bf4aba8bc550498d0da70.webp"
+    },
+    {
+      "id": "e389878a279dbf1a3d1b2903",
+      "name": "Круассан Фисташковый",
+      "description": "Круассан Фисташковый",
+      "price": 1690.0,
+      "image": "https://imageproxy.wolt.com/assets/68d440c8e1d96d900932eb7b",
+      "available": true,
+      "popular": false,
+      "local_image": "assets/e389878a279dbf1a3d1b2903.webp"
+    },
+    {
+      "id": "e66058f8b601d81b8d1cbc10",
+      "name": "Турецкий завтрак",
+      "description": "",
+      "price": 3550.0,
+      "image": "https://imageproxy.wolt.com/assets/6a4f32f969da161c0fd800ef",
+      "available": true,
+      "popular": false,
+      "local_image": "assets/e66058f8b601d81b8d1cbc10.webp"
+    },
+    {
+      "id": "e8856a885ae775e3f02b13c5",
+      "name": "Макаруны",
+      "description": "Макаруны",
+      "price": 1500.0,
+      "image": "https://imageproxy.wolt.com/assets/67be9f32f4c0e01be071a754",
+      "available": true,
+      "popular": false,
+      "local_image": "assets/e8856a885ae775e3f02b13c5.webp"
+    },
+    {
+      "id": "eb02b594368984ccda3314b0",
+      "name": "Кофе \"Латте\" (340 мл.)",
+      "description": "Эспрессо, молоко, взбитое на пару и немного\nмолочной пены.",
+      "price": 1350.0,
+      "image": "https://wolt-menu-images-cdn.wolt.com/menu-images/5ea1c0c2005466b04dcc40a6/08aa6fb6-4272-11ee-a9a2-3e3133b7d210_4f7eeb46_9569_11eb_abc1_d6a51a6c6bd6______.jpeg",
+      "available": true,
+      "popular": false,
+      "local_image": "assets/eb02b594368984ccda3314b0.webp"
+    },
+    {
+      "id": "ed076321945f07694be43858",
+      "name": "говяжье рагу с пюре",
+      "description": "",
+      "price": 4000.0,
+      "image": "https://imageproxy.wolt.com/assets/67d29c7b6bbe917b785ea36a",
+      "available": true,
+      "popular": false,
+      "local_image": "assets/ed076321945f07694be43858.webp"
+    },
+    {
+      "id": "edf0c3515e918d44f5a3874b",
+      "name": "Панкейк с нутеллой",
+      "description": "",
+      "price": 3400.0,
+      "image": "https://imageproxy.wolt.com/assets/6a4f333a036cbdf8f0b73bc6",
+      "available": true,
+      "popular": false,
+      "local_image": "assets/edf0c3515e918d44f5a3874b.webp"
+    },
+    {
+      "id": "ef90f2ab5e5e83d7ae21d104",
+      "name": "Мокко",
+      "description": "Эспрессо, шоколад, молоко, взбитые сливки и шоколадная крошка.",
+      "price": 1700.0,
+      "image": "https://wolt-menu-images-cdn.wolt.com/menu-images/5ea1c0c2005466b04dcc40a6/08b140fc-4272-11ee-b66e-7ae07e7a93eb_c1dd4da2_2498_11ee_8acb_c2698419c716______.jpg",
+      "available": true,
+      "popular": false,
+      "local_image": "assets/ef90f2ab5e5e83d7ae21d104.webp"
+    },
+    {
+      "id": "f0172168b12186125419af8f",
+      "name": "Бриошь с яйцом пашот",
+      "description": "",
+      "price": 2800.0,
+      "image": "https://imageproxy.wolt.com/assets/6a4f3332036cbdf8f0b73bc5",
+      "available": true,
+      "popular": false,
+      "local_image": "assets/f0172168b12186125419af8f.webp"
+    },
+    {
+      "id": "f1088d8fe1f4bcf89b7cfe02",
+      "name": "Кофе \"Капучино\" (340 мл.)",
+      "description": "Эспрессо, молоко, взбитое на пару и плотная\nмолочная пена.",
+      "price": 1350.0,
+      "image": "https://wolt-menu-images-cdn.wolt.com/menu-images/5ea1c0c2005466b04dcc40a6/08ab7bae-4272-11ee-a9a2-3e3133b7d210_2ca960e2_9569_11eb_a40c_2669b4b7cd7f________________________.jpeg",
+      "available": true,
+      "popular": false,
+      "local_image": "assets/f1088d8fe1f4bcf89b7cfe02.webp"
+    },
+    {
+      "id": "f1dcdfeb68f2f432de9eac2e",
+      "name": "Бефстроганов",
+      "description": "",
+      "price": 3950.0,
+      "image": "https://imageproxy.wolt.com/assets/67b2f39cb6b7de2eca592418",
+      "available": true,
+      "popular": false,
+      "local_image": "assets/f1dcdfeb68f2f432de9eac2e.webp"
+    },
+    {
+      "id": "f1e5b9964f60b194199156e4",
+      "name": "Ваниль",
+      "description": "Ваниль",
+      "price": 100.0,
+      "image": "https://wolt-menu-images-cdn.wolt.com/menu-images/5fcf19c764ad4f5504c067db/7d62b4d0-9bab-11ed-b562-7665455d3cd5_150x150",
+      "available": true,
+      "popular": false,
+      "local_image": "assets/f1e5b9964f60b194199156e4.webp"
+    },
+    {
+      "id": "f2b988100f8d40ea4b64c401",
+      "name": "Шоколад",
+      "description": "Шоколад",
+      "price": 100.0,
+      "image": "https://wolt-menu-images-cdn.wolt.com/menu-images/5fcf19c764ad4f5504c067db/7d62b4d0-9bab-11ed-b562-7665455d3cd5_150x150",
+      "available": true,
+      "popular": false,
+      "local_image": "assets/f2b988100f8d40ea4b64c401.webp"
+    },
+    {
+      "id": "f4d27e29b92194bc28ca1cc8",
+      "name": "Блин с семгой",
+      "description": "",
+      "price": 3150.0,
+      "image": "https://wolt-menu-images-cdn.wolt.com/menu-images/5ea1c0c2005466b04dcc40a6/eb0dbf80-e20d-11ee-b3b6-ee7fc8dd9626_dsc09881.jpg",
+      "available": true,
+      "popular": false,
+      "local_image": "assets/f4d27e29b92194bc28ca1cc8.webp"
+    },
+    {
+      "id": "f67dcb7b7cfe392467062df8",
+      "name": "Coca-Cola",
+      "description": "250 мл",
+      "price": 950.0,
+      "image": "https://wolt-menu-images-cdn.wolt.com/menu-images/5ea1c0c2005466b04dcc40a6/08eace12-4272-11ee-b66e-7ae07e7a93eb_koy4ygzeslxkdqrrtrgd",
+      "available": true,
+      "popular": false,
+      "local_image": "assets/f67dcb7b7cfe392467062df8.webp"
+    },
+    {
+      "id": "f6ddac0b4f1dc2434d8dbacc",
+      "name": "Апельсиновый фреш",
+      "description": "Апельсиновый фреш",
+      "price": 2800.0,
+      "image": "https://wolt-menu-images-cdn.wolt.com/menu-images/5ea1c0c2005466b04dcc40a6/08e50afe-4272-11ee-b66e-7ae07e7a93eb_ubl4swp4ygsuvos0exo1",
+      "available": true,
+      "popular": false,
+      "local_image": "assets/f6ddac0b4f1dc2434d8dbacc.webp"
+    },
+    {
+      "id": "f7fdaefa1f3aa55b07520e6d",
+      "name": "Сырные палочки",
+      "description": "Сырные палочки",
+      "price": 2400.0,
+      "image": "https://wolt-menu-images-cdn.wolt.com/menu-images/5ea1c0c2005466b04dcc40a6/08a07b0a-4272-11ee-a9a2-3e3133b7d210_75b9a8e4_d9bb_11ed_8944_4e511504cb44_dsc00891.jpeg",
+      "available": true,
+      "popular": false,
+      "local_image": "assets/f7fdaefa1f3aa55b07520e6d.webp"
+    },
+    {
+      "id": "fa24ff2ab967fed2f1ff316b",
+      "name": "Кимбап",
+      "description": "",
+      "price": 2900.0,
+      "image": "https://imageproxy.wolt.com/assets/67d299b56bbe917b785ea283",
+      "available": true,
+      "popular": false,
+      "local_image": "assets/fa24ff2ab967fed2f1ff316b.webp"
+    },
+    {
+      "id": "fb14631baebf8608de3e271f",
+      "name": "Шакшука",
+      "description": "",
+      "price": 3000.0,
+      "image": "https://imageproxy.wolt.com/assets/67d293307d220d43098ab300",
+      "available": true,
+      "popular": false,
+      "local_image": "assets/fb14631baebf8608de3e271f.webp"
+    },
+    {
+      "id": "fb448761c4030a52bb33463b",
+      "name": "Кокосовый Раф",
+      "description": "Эспрессо, сливки, сироп кокосовый.",
+      "price": 1800.0,
+      "image": "https://wolt-menu-images-cdn.wolt.com/menu-images/5ea1c0c2005466b04dcc40a6/08d773ee-4272-11ee-b66e-7ae07e7a93eb_a72fc11e_8884_11ea_95d1_0a58646bd20b_dsc_4353.jpeg",
+      "available": true,
+      "popular": false,
+      "local_image": "assets/fb448761c4030a52bb33463b.webp"
+    },
+    {
+      "id": "fc397a1028ef8b2d076b7b85",
+      "name": "Кокос",
+      "description": "Кокос",
+      "price": 100.0,
+      "image": "https://wolt-menu-images-cdn.wolt.com/menu-images/5fcf19c764ad4f5504c067db/7d62b4d0-9bab-11ed-b562-7665455d3cd5_150x150",
+      "available": true,
+      "popular": false,
+      "local_image": "assets/fc397a1028ef8b2d076b7b85.webp"
+    }
+  ],
+  "popular_ids": [
+    "625cedbe45f55dfa94f33850",
+    "2fa2d4d3337a3d693d3a8c06",
+    "03086ce18da9160498becf0c",
+    "41cef96c62cd8eb3788df371",
+    "208bb6480975e84669d711be",
+    "c4b2d431130f79075f0e1677",
+    "a9b5f64d0fa06d9ae6e27666",
+    "5b0c9dd93a8387f5e0d291f3",
+    "3c05630efb2c060d6825cdbd",
+    "c7a0c61178d06dab77938752",
+    "4af7690768529a98d78992d0",
+    "decee5ba6b8087bac7f99c00"
+  ]
+}
