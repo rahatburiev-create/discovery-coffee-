@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#352d25">
+  <meta name="description" content="Кофе, завтраки, любимые блюда и десерты Discovery Coffee в Жезказгане. Электронное меню, корзина и контакты. Улица Омарова, 7/1.">
+  <title>Discovery Coffee — меню · Жезказган</title>
+  <link rel="icon" href="assets/logo.webp">
+  <link rel="stylesheet" href="assets/fonts.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a href="#menu" class="skip-link">К меню</a>
+  <header class="header">
+    <div class="header-inner">
+      <a class="brand" href="#" aria-label="Discovery Coffee — главная">
+        <img src="assets/logo.webp" alt="" width="48" height="48">
+        <span>DISCOVERY<small>COFFEE</small></span>
+      </a>
+      <nav class="main-nav" aria-label="Основная навигация">
+        <a class="active" href="#menu" data-t="menu">Меню</a>
+        <button data-action="about" data-t="about">О кофейне</button>
+        <a href="#contacts" data-t="contacts">Контакты</a>
+      </nav>
+      <div class="header-right">
+        <span class="city"><i data-icon="pin"></i><span data-t="city">Жезказган</span></span>
+        <label class="language"><span class="sr-only">Язык / Тіл</span><select id="language" aria-label="Язык / Тіл"><option value="ru">RU</option><option value="kk">ҚАЗ</option></select><i data-icon="chevron"></i></label>
+        <button class="cart-header" data-action="cart"><i data-icon="bag"></i><span class="cart-word" data-t="myOrder">Мой заказ</span><b id="cart-count">0</b></button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero wrap" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="eyebrow"><span></span> COFFEE. FOOD. DISCOVERY.</p>
+        <h1 id="hero-title" data-t-html="hero">Маленькие радости.<br><em>Большая любовь.</em></h1>
+        <p class="hero-description" data-t="heroDesc">К первому глотку кофе, неспешным завтракам<br>и встречам, которые хочется продлить.</p>
+        <div class="hero-actions"><a class="button dark" href="#menu"><i data-icon="menu"></i><span data-t="viewMenu">Смотреть меню</span></a><button class="text-button" data-action="about"><i data-icon="info"></i><span data-t="meet">Давайте знакомиться</span></button></div>
+        <div class="hero-foot"><span><i data-icon="pin"></i><span data-t="addressShort">Омарова, 7/1 · Жезказган</span></span><span class="open-label" id="open-label"></span></div>
+      </div>
+      <div class="hero-visual"><img src="assets/hero.webp" alt="Блюда из меню Discovery Coffee" fetchpriority="high"><div class="hero-sticker"><i data-icon="sun"></i><span data-t-html="sticker">Вкусно быть<br>вместе</span></div><span class="photo-caption">DISCOVER YOUR FAVOURITES</span></div>
+    </section>
+
+    <section id="menu" class="menu-section wrap" aria-labelledby="menu-title">
+      <div class="menu-heading"><div><p class="eyebrow" data-t="menuEyebrow">ВЫБИРАЙТЕ ПО НАСТРОЕНИЮ</p><h2 id="menu-title" data-t="ourMenu">Наше меню</h2></div><p class="menu-intro" data-t-html="menuIntro">От утреннего капучино<br>до вашего любимого ужина.</p></div>
+      <div class="menu-toolbar">
+        <div class="mode-tabs" id="mode-tabs" aria-label="Раздел меню"></div>
+        <label class="search-box"><i data-icon="search"></i><input id="search" type="search" autocomplete="off" placeholder="Найти что-нибудь вкусное" aria-label="Поиск по меню"><button id="clear-search" hidden aria-label="Очистить поиск"><i data-icon="close"></i></button></label>
+      </div>
+      <div class="menu-layout">
+        <aside class="menu-sidebar"><div class="sidebar-inner"><p class="sidebar-label" data-t="categories">КАТЕГОРИИ</p><nav id="categories" aria-label="Категории меню"></nav><div class="sidebar-note"><i data-icon="cup"></i><p data-t="sideNote">Для хорошего дня всегда найдётся повод.</p><span>DISCOVERY COFFEE</span></div></div></aside>
+        <div class="menu-content">
+          <nav id="mobile-categories" class="mobile-categories" aria-label="Категории меню"></nav>
+          <div class="results-heading"><div><h3 id="results-title">Популярное <span class="sparkle">✳</span></h3><p id="results-caption"></p></div><label class="sort"><span class="sr-only" data-t="sortLabel">Сортировка</span><select id="sort"><option value="popular">По популярности</option><option value="price-asc">Сначала дешевле</option><option value="price-desc">Сначала дороже</option><option value="name">По названию</option></select><i data-icon="chevron"></i></label></div>
+          <div id="products" class="products" aria-live="polite"><div class="loading-state">Загружаем меню…</div></div>
+          <button class="button outline browse-all" id="browse-all" data-action="all"><i data-icon="grid"></i><span data-t="allDishes">Посмотреть всё меню</span></button>
+          <p class="price-note" data-t="priceNote">Цены и наличие могут меняться. Пожалуйста, уточняйте у официанта.</p>
+          <div class="coffee-banner"><div><p class="eyebrow">A LITTLE COFFEE BREAK</p><h3 data-t="coffeeMoment">Время для вашего кофе.</h3><p data-t="coffeeDesc">Классика, которую хочется повторить.</p><button class="button light" data-action="coffee"><i data-icon="cup"></i><span data-t="chooseCoffee">Выбрать кофе</span></button></div><img id="coffee-banner-img" src="assets/hero.webp" alt="Кофе Discovery Coffee" loading="lazy"></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contacts" class="contacts-section"><div class="wrap contact-inner"><div class="contact-intro"><p class="eyebrow" data-t="seeYou">ДО ВСТРЕЧИ В DISCOVERY</p><h2 data-t-html="contactTitle">Ваше любимое место.<br><em>Совсем рядом.</em></h2><p data-t="contactDesc">Заходите за кофе. Оставайтесь ради атмосферы.</p><div class="socials"><a href="https://www.instagram.com/discovery_coffee_zhezkazgan/" target="_blank" rel="noopener noreferrer"><i data-icon="instagram"></i> Instagram</a><a href="https://wolt.com/ru/kaz/jezqazgan/restaurant/discovery-coffee-jezqazgan" target="_blank" rel="noopener noreferrer"><i data-icon="delivery"></i><span data-t="delivery">Доставка Wolt</span></a><a href="https://wa.me/77087143179" target="_blank" rel="noopener noreferrer"><i data-icon="whatsapp"></i>WhatsApp</a></div></div><div class="contact-details"><div><i data-icon="pin"></i><div><span data-t="findUs">Ждём вас по адресу</span><h3 data-t="address">Жезказган, улица Омарова, 7/1</h3><a href="https://2gis.kz/zhezkazgan/firm/70000001106160997" target="_blank" rel="noopener noreferrer" data-t="directions">Как добраться</a></div></div><div><i data-icon="clock"></i><div><span data-t="hoursLabel">Режим работы</span><h3 data-t="hours">Пн–Сб 08:00–00:00 · Вс 10:00–00:00</h3></div></div><div><i data-icon="phone"></i><div><span data-t="callUs">Будем рады вашему звонку</span><h3><a href="tel:+77087143179">+7 708 714 31 79</a></h3></div></div></div></div></section>
+  </main>
+  <footer><div class="wrap footer-inner"><a href="#" class="brand footer-brand"><img src="assets/logo.webp" alt="" width="38" height="38"><span>DISCOVERY<small>COFFEE</small></span></a><span>© <span id="year">2026</span> Discovery Coffee · <span data-t="city">Жезказган</span></span><div><button class="footer-link" data-action="sources" data-t="menuInfo">Информация о меню</button><a href="https://2gis.kz/zhezkazgan/firm/70000001106160997" target="_blank" rel="noopener noreferrer" data-t="review">Оставить отзыв</a></div></div></footer>
+  <button class="mobile-cart" id="mobile-cart" data-action="cart" hidden><span><i data-icon="bag"></i><b id="mobile-cart-count">0</b><span data-t="myOrder">Мой заказ</span></span><strong id="mobile-cart-total"></strong></button>
+  <dialog id="product-dialog" class="product-dialog"></dialog>
+  <dialog id="cart-dialog" class="cart-dialog"></dialog>
+  <dialog id="info-dialog" class="info-dialog"></dialog>
+  <dialog id="receipt-dialog" class="receipt-dialog"></dialog>
+  <div id="toast" class="toast" role="status"></div>
+  <script src="app.js"></script>
+</body>
+</html>
